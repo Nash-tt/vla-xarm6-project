@@ -1,6 +1,10 @@
 """从 OpenPI/US-VLA 实验产物导出白名单摘要，不复制路径、原始日志或凭据。"""
 import hashlib
 import json
+import ast
+import csv
+import math
+import re
 from pathlib import Path
 
 
@@ -10,6 +14,63 @@ def load(path):
 
 def evidence(path):
     return {"name": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+
+
+def snapshot_openpi_run(directory, experiment_id, log=None):
+    directory = Path(directory)
+    record = load(directory / "resolved_config.json")
+    cfg = record["config"]
+    result = load(directory / "result.json")
+    log = Path(log) if log else directory / "train.log"
+    report = {
+        "experiment_id": experiment_id,
+        "run_name": directory.name,
+        "started_at": record["started_at"],
+        "configuration": {key: cfg[key] for key in ("name", "batch_size", "num_train_steps", "seed",
+            "num_workers", "model", "optimizer", "lr_schedule", "ema_decay", "save_interval",
+            "keep_period", "log_interval")},
+        "result_at_local_snapshot": {key: result[key] for key in ("status", "completed_steps",
+            "finished_at", "stopped_at", "resumable_checkpoint", "latest_verified_checkpoint",
+            "elapsed_seconds_including_initialization_and_checkpoint", "sampled_peak_memory_MiB",
+            "test_checkpoint_removed_for_disk_space") if key in result},
+        "packages": record["packages"],
+        "source_sha256": record["source_sha256"],
+        "evidence": [evidence(directory / name) for name in ("resolved_config.json", "result.json")],
+    }
+    if log.exists():
+        text = log.read_text()
+        report["evidence"].append(evidence(log))
+        seen = set()
+        groups = {}
+        for match in re.finditer(r"^(\[.*)\.value: (\([^\n]*?\))@(\w+)", text, re.M):
+            path, shape, _ = match.groups()
+            if path in seen:
+                continue
+            seen.add(path)
+            keys = re.findall(r"\['([^']+)'\]", path)
+            count = math.prod(ast.literal_eval(shape))
+            if keys[:2] == ["PaliGemma", "img"]:
+                group = "siglip_full"
+            elif keys[:2] == ["PaliGemma", "llm"]:
+                group = "action" if any(key.endswith("_1") for key in keys) else "language"
+                group += "_lora" if "lora" in path else "_frozen"
+            else:
+                group = keys[0]
+            groups[group] = groups.get(group, 0) + count
+        if groups:
+            report["parameters_from_logged_shapes"] = {"groups": groups, "total": sum(groups.values()),
+                "trainable_by_verified_llm_freeze_rule": sum(value for key, value in groups.items()
+                                                              if not key.endswith("_frozen"))}
+        saves = re.findall(r"Finished asynchronous save .*? in ([0-9.]+) seconds", text)
+        report["checkpoint_save_seconds_from_log"] = [float(value) for value in saves]
+    samples = directory / "gpu_samples.csv"
+    if samples.exists():
+        with samples.open() as stream:
+            rows = list(csv.reader(stream))[1:]
+        report["sampled_nvidia_smi_peak_MiB"] = max(int(row[1].strip().split()[0])
+                                                     for row in rows if len(row) == 4)
+        report["evidence"].append(evidence(samples))
+    return report
 
 
 def snapshot(root, experiment_id):

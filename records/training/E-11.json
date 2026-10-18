@@ -1,0 +1,146 @@
+{
+  "experiment_id": "E-11",
+  "run_name": "pi05_baseline_5090_bs16_test_E01",
+  "started_at": "2026-10-17T07:29:37.894153+00:00",
+  "configuration": {
+    "name": "pi05_ur_baseline",
+    "batch_size": 16,
+    "num_train_steps": 120,
+    "seed": 42,
+    "num_workers": 2,
+    "model": {
+      "action_dim": 32,
+      "action_horizon": 50,
+      "max_token_len": 200,
+      "dtype": "bfloat16",
+      "paligemma_variant": "gemma_2b_lora",
+      "action_expert_variant": "gemma_300m_lora",
+      "pi05": true,
+      "discrete_state_input": true,
+      "usfm_config": {
+        "enabled": false,
+        "ultrasound_image_key": "right_wrist_0_rgb",
+        "output_dim": 2048,
+        "dtype": "bfloat16"
+      },
+      "fusion_config": {
+        "enabled": false,
+        "hidden_dim": 2048,
+        "num_heads": 8,
+        "out_dim": 1024,
+        "ffn_dim": null,
+        "dropout_rate": 0.1,
+        "num_layers": 1,
+        "dtype": "bfloat16"
+      },
+      "pytorch_compile_mode": "max-autotune"
+    },
+    "optimizer": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "warmup_steps": 1000,
+      "peak_lr": 5e-05,
+      "decay_steps": 1000000,
+      "decay_lr": 5e-05
+    },
+    "ema_decay": null,
+    "save_interval": 5000,
+    "keep_period": null,
+    "log_interval": 10
+  },
+  "result_at_local_snapshot": {
+    "status": "completed",
+    "completed_steps": 120,
+    "finished_at": "2026-10-17T07:36:59.256850+00:00",
+    "elapsed_seconds_including_initialization_and_checkpoint": 441.35613089302205
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "torch": "2.7.1",
+    "numpy": "1.26.4",
+    "orbax-checkpoint": "0.11.13"
+  },
+  "source_sha256": {
+    "src/openpi/models/usfm_encoder.py": "f32054acd31bd180747a4fff61b6be8b91c55456624c6545be887315e26c364e",
+    "src/openpi/models/pi0.py": "61fb07ea6746a29c5152afe88e29fa7d6e54c11f9000f88c0b8c455fd3963495",
+    "src/openpi/models/ultrasound_fusion.py": "b0d271e5c8471d9887285b257f2849488f8040d43344fbe8d840feea96db0f59",
+    "src/openpi/training/config.py": "87b4c5665973ffd075492e177af2dc821b173bd8f6fd297fe2265cf0d19d5fad",
+    "src/openpi/training/weight_loaders.py": "03c42d1dd8a91e50af3703392725b7d373a8398b2a3b19bd6e4f4615888c6097",
+    "scripts/train.py": "22f98a06aaa6e68e0f725d727ab95398238d1cae8a46bb94e829f330758a9baf"
+  },
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "9f237988f324aca0478432ebc0bd092a41e9108b1b12b6009a60285dccd53d97"
+    },
+    {
+      "name": "result.json",
+      "sha256": "66b0ae5d352ac590ab6f134690e81c5ad4963654261ebb65648498950682df67"
+    },
+    {
+      "name": "train.log",
+      "sha256": "be186e8a0616fc044c356c45f4f2706ca3965ab81658288f5a3511815cfa6f26"
+    },
+    {
+      "name": "gpu_samples.csv",
+      "sha256": "8f3bd0008782f67378b8366255b3346859576d75b7a673038c787a5dbf316f7c"
+    }
+  ],
+  "parameters_from_logged_shapes": {
+    "groups": {
+      "siglip_full": 414803696,
+      "language_frozen": 2508531712,
+      "action_frozen": 427932672,
+      "language_lora": 27869184,
+      "action_lora": 22118400,
+      "action_in_proj": 33792,
+      "action_out_proj": 32800,
+      "time_mlp_in": 1049600,
+      "time_mlp_out": 1049600
+    },
+    "total": 3403421456,
+    "trainable_by_verified_llm_freeze_rule": 466957072
+  },
+  "checkpoint_save_seconds_from_log": [
+    33.4
+  ],
+  "sampled_nvidia_smi_peak_MiB": 29532,
+  "recorded_summary_date": "2026-10-18",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5090",
+    "total_memory_MiB": 32607,
+    "driver": "595.99.02"
+  },
+  "dataset": {
+    "id": "usvla/US",
+    "revision": "afa73d512b7a980b55e84536b47ae08c059b0697",
+    "frames": 29665,
+    "episodes": 120,
+    "independent_validation": false
+  },
+  "status_at_summary": "completed_short_test",
+  "limits": [
+    "原始配置、日志及显存采样仅保存在本地；发布有限字段与SHA256",
+    "nvidia-smi进程占用不是allocator实际缓冲峰值",
+    "正式训练均未完成30k，无独立效果或论文指标复现",
+    "2026-10-18未重新连接远程；停止及恢复点信息为此前会话已核验事实"
+  ],
+  "test_checkpoint_removed_for_disk_space": true,
+  "stable_throughput": {
+    "experiment_id": "E-11",
+    "batch_size": 16,
+    "interval_start_step": 30.0,
+    "interval_end_step": 116.0,
+    "interval_seconds": 145.657,
+    "seconds_per_step": 1.6936860465116281,
+    "samples_per_second": 9.446851164036056,
+    "estimated_compute_hours_for_240000_samples": 7.05702519379845
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从 LeRobot checkpoint 和训练日志导出有限字段的实验快照，不运行训练。"""
+"""从 LeRobot/OpenPI 配置与训练日志导出有限字段快照，不运行训练。"""
 import argparse
 import hashlib
 import json
@@ -22,9 +22,15 @@ def main():
     parser.add_argument('--log', type=Path)
     parser.add_argument('--id', required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--format', choices=('lerobot', 'usvla'), default='lerobot',
-                        help='usvla 模式的 --run 指向 reproduction/experiments')
+    parser.add_argument('--format', choices=('lerobot', 'usvla', 'openpi'), default='lerobot',
+                        help='usvla: E-08实验集合；openpi: 单个含resolved_config.json的实验目录')
     args = parser.parse_args()
+    if args.format == 'openpi':
+        from snapshot_usvla_record import snapshot_openpi_run
+        result = snapshot_openpi_run(args.run, args.id, args.log)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
+        return
     if args.format == 'usvla':
         from snapshot_usvla_record import snapshot
         result = snapshot(args.run, args.id)

@@ -1,0 +1,148 @@
+{
+  "experiment_id": "E-12",
+  "run_name": "usvla_5090_bs16_test_E01",
+  "started_at": "2026-10-17T07:50:24.869487+00:00",
+  "configuration": {
+    "name": "pi05_ur_usfm_fusion",
+    "batch_size": 16,
+    "num_train_steps": 120,
+    "seed": 42,
+    "num_workers": 2,
+    "model": {
+      "action_dim": 32,
+      "action_horizon": 50,
+      "max_token_len": 200,
+      "dtype": "bfloat16",
+      "paligemma_variant": "gemma_2b_lora",
+      "action_expert_variant": "gemma_300m_lora",
+      "pi05": true,
+      "discrete_state_input": true,
+      "usfm_config": {
+        "enabled": true,
+        "ultrasound_image_key": "right_wrist_0_rgb",
+        "output_dim": 2048,
+        "dtype": "bfloat16"
+      },
+      "fusion_config": {
+        "enabled": true,
+        "hidden_dim": 2048,
+        "num_heads": 8,
+        "out_dim": 1024,
+        "ffn_dim": 4096,
+        "dropout_rate": 0.1,
+        "num_layers": 1,
+        "dtype": "bfloat16"
+      },
+      "pytorch_compile_mode": "max-autotune"
+    },
+    "optimizer": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "warmup_steps": 1000,
+      "peak_lr": 5e-05,
+      "decay_steps": 1000000,
+      "decay_lr": 5e-05
+    },
+    "ema_decay": null,
+    "save_interval": 5000,
+    "keep_period": null,
+    "log_interval": 10
+  },
+  "result_at_local_snapshot": {
+    "status": "completed",
+    "completed_steps": 120,
+    "finished_at": "2026-10-17T08:04:51.930148+00:00",
+    "elapsed_seconds_including_initialization_and_checkpoint": 867.0542669160059
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "torch": "2.7.1",
+    "numpy": "1.26.4",
+    "orbax-checkpoint": "0.11.13"
+  },
+  "source_sha256": {
+    "src/openpi/models/usfm_encoder.py": "f32054acd31bd180747a4fff61b6be8b91c55456624c6545be887315e26c364e",
+    "src/openpi/models/pi0.py": "61fb07ea6746a29c5152afe88e29fa7d6e54c11f9000f88c0b8c455fd3963495",
+    "src/openpi/models/ultrasound_fusion.py": "b0d271e5c8471d9887285b257f2849488f8040d43344fbe8d840feea96db0f59",
+    "src/openpi/training/config.py": "87b4c5665973ffd075492e177af2dc821b173bd8f6fd297fe2265cf0d19d5fad",
+    "src/openpi/training/weight_loaders.py": "03c42d1dd8a91e50af3703392725b7d373a8398b2a3b19bd6e4f4615888c6097",
+    "scripts/train.py": "22f98a06aaa6e68e0f725d727ab95398238d1cae8a46bb94e829f330758a9baf"
+  },
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "444b8c57ae221ee3734433cf8c44b08d93cc07e195b419c35f994bdb50ed7140"
+    },
+    {
+      "name": "result.json",
+      "sha256": "e59d0bbec9b9f168f547d6a799dbedd2c6bdf1990da5e99d039018b49d9b130d"
+    },
+    {
+      "name": "train.log",
+      "sha256": "5617373cfad7559dc769ee6dc685e29f574bcfdcc72582fa1e78aec04653a71d"
+    },
+    {
+      "name": "gpu_samples.csv",
+      "sha256": "3b3474835dc16ea358904d63c771f5e44ecaea74f0427fa7b23db46abc9ae664"
+    }
+  ],
+  "parameters_from_logged_shapes": {
+    "groups": {
+      "siglip_full": 414803696,
+      "language_frozen": 2508531712,
+      "action_frozen": 427932672,
+      "language_lora": 27869184,
+      "action_lora": 22118400,
+      "action_in_proj": 33792,
+      "action_out_proj": 32800,
+      "time_mlp_in": 1049600,
+      "time_mlp_out": 1049600,
+      "ultrasound_fusion": 35683328,
+      "usfm_encoder": 87240272
+    },
+    "total": 3526345056,
+    "trainable_by_verified_llm_freeze_rule": 589880672
+  },
+  "checkpoint_save_seconds_from_log": [
+    452.16
+  ],
+  "sampled_nvidia_smi_peak_MiB": 29522,
+  "recorded_summary_date": "2026-10-18",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5090",
+    "total_memory_MiB": 32607,
+    "driver": "595.99.02"
+  },
+  "dataset": {
+    "id": "usvla/US",
+    "revision": "afa73d512b7a980b55e84536b47ae08c059b0697",
+    "frames": 29665,
+    "episodes": 120,
+    "independent_validation": false
+  },
+  "status_at_summary": "completed_short_test",
+  "limits": [
+    "原始配置、日志及显存采样仅保存在本地；发布有限字段与SHA256",
+    "nvidia-smi进程占用不是allocator实际缓冲峰值",
+    "正式训练均未完成30k，无独立效果或论文指标复现",
+    "2026-10-18未重新连接远程；停止及恢复点信息为此前会话已核验事实"
+  ],
+  "checkpoint_save_seconds": 452.16,
+  "stable_throughput": {
+    "experiment_id": "E-12",
+    "batch_size": 16,
+    "interval_start_step": 34.0,
+    "interval_end_step": 114.0,
+    "interval_seconds": 107.494,
+    "seconds_per_step": 1.343675,
+    "samples_per_second": 11.907641356726888,
+    "estimated_compute_hours_for_240000_samples": 5.598645833333333
+  }
+}

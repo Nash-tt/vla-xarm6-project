@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-18",
+  "measurements": [
+    {
+      "experiment_id": "E-09",
+      "batch_size": 8,
+      "interval_start_step": 200.0,
+      "interval_end_step": 634.0,
+      "interval_seconds": 271.997,
+      "seconds_per_step": 0.626721198156682,
+      "samples_per_second": 12.764846671102989,
+      "estimated_compute_hours_for_240000_samples": 5.222676651305684
+    },
+    {
+      "experiment_id": "E-10",
+      "batch_size": 8,
+      "interval_start_step": 200.0,
+      "interval_end_step": 983.0,
+      "interval_seconds": 947.461,
+      "seconds_per_step": 1.2100395913154534,
+      "samples_per_second": 6.611353923802668,
+      "estimated_compute_hours_for_240000_samples": 10.083663260962112
+    },
+    {
+      "experiment_id": "E-11",
+      "batch_size": 16,
+      "interval_start_step": 30.0,
+      "interval_end_step": 116.0,
+      "interval_seconds": 145.657,
+      "seconds_per_step": 1.6936860465116281,
+      "samples_per_second": 9.446851164036056,
+      "estimated_compute_hours_for_240000_samples": 7.05702519379845
+    },
+    {
+      "experiment_id": "E-12",
+      "batch_size": 16,
+      "interval_start_step": 34.0,
+      "interval_end_step": 114.0,
+      "interval_seconds": 107.494,
+      "seconds_per_step": 1.343675,
+      "samples_per_second": 11.907641356726888,
+      "estimated_compute_hours_for_240000_samples": 5.598645833333333
+    }
+  ],
+  "limits": [
+    "区间长度与日志频率不同；非严格受控基准",
+    "时间估算排除初始化、编译和保存，不代表完成实测"
+  ]
+}

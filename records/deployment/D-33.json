@@ -1,0 +1,98 @@
+{
+  "scope": "live observations, official inference, no motion commands",
+  "results": [
+    {
+      "tcp_read_ms": 0.11319993063807487,
+      "rgb_read_ms": 0.8128001354634762,
+      "ultrasound_read_ms": 29.51500006020069,
+      "assembly_ms": 4.997999873012304,
+      "observation_ms": 35.446800058707595,
+      "rgb_age_ms": 15.999999828636646,
+      "ultrasound_age_ms": 119.3434,
+      "tcp_age_ms": 47.0000000204891,
+      "packet_index": 132119,
+      "request_ms": 920.7772000227123,
+      "total_ms": 957.1316000074148,
+      "request": 0,
+      "infer_ms": 205.29977302066982,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 715.4774270020425
+    }
+  ],
+  "warmup_ms": 25110.066200140864,
+  "summary": {
+    "tcp_read_ms": {
+      "mean": 0.11319993063807487,
+      "p95": 0.11319993063807487,
+      "max": 0.11319993063807487
+    },
+    "rgb_read_ms": {
+      "mean": 0.8128001354634762,
+      "p95": 0.8128001354634762,
+      "max": 0.8128001354634762
+    },
+    "ultrasound_read_ms": {
+      "mean": 29.51500006020069,
+      "p95": 29.51500006020069,
+      "max": 29.51500006020069
+    },
+    "assembly_ms": {
+      "mean": 4.997999873012304,
+      "p95": 4.997999873012304,
+      "max": 4.997999873012304
+    },
+    "observation_ms": {
+      "mean": 35.446800058707595,
+      "p95": 35.446800058707595,
+      "max": 35.446800058707595
+    },
+    "rgb_age_ms": {
+      "mean": 15.999999828636646,
+      "p95": 15.999999828636646,
+      "max": 15.999999828636646
+    },
+    "ultrasound_age_ms": {
+      "mean": 119.3434,
+      "p95": 119.3434,
+      "max": 119.3434
+    },
+    "tcp_age_ms": {
+      "mean": 47.0000000204891,
+      "p95": 47.0000000204891,
+      "max": 47.0000000204891
+    },
+    "request_ms": {
+      "mean": 920.7772000227123,
+      "p95": 920.7772000227123,
+      "max": 920.7772000227123
+    },
+    "total_ms": {
+      "mean": 957.1316000074148,
+      "p95": 957.1316000074148,
+      "max": 957.1316000074148
+    },
+    "infer_ms": {
+      "mean": 205.29977302066982,
+      "p95": 205.29977302066982,
+      "max": 205.29977302066982
+    },
+    "request_other_ms": {
+      "mean": 715.4774270020425,
+      "p95": 715.4774270020425,
+      "max": 715.4774270020425
+    }
+  },
+  "experiment_id": "D-33",
+  "date": "2026-10-31",
+  "weights": "official pi0_base unchanged",
+  "normalization": "E-07 task state/action statistics",
+  "output_semantics": "six TCP dimensions, unnormalized then added to observation state",
+  "first_target_distance_mm": 16.387465184977405,
+  "max_adjacent_translation_mm": 0.8729582744421244,
+  "motion_commands": 0,
+  "server_stopped": true,
+  "initial_attempt": "RealSense startup timed out while Viewer running; user closed Viewer then test succeeded"
+}

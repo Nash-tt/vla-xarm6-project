@@ -1,0 +1,36 @@
+{
+  "experiment_id": "D-87",
+  "training_experiment": "E-17",
+  "date": "2026-11-22",
+  "shadow_repeated_this_run": false,
+  "shadow_skip_source": "explicit user instruction; existing prior shadow checks and live preflight retained",
+  "execution": {
+    "joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_workspace_mm": 100.0,
+    "speed_deg_s": 10.0,
+    "acc_deg_s2": 20,
+    "checked": 89,
+    "executed_commands": 88,
+    "prediction_chunks": 2,
+    "roundtrip_s": [
+      0.2660000000614673,
+      0.2029999999795109
+    ],
+    "final_rejection": "TCP session workspace exceeds 100mm",
+    "stop_return_code": 0,
+    "evidence_sha256": "3a23d9cbbff2458904a1e629ad51fe98f5e994bab40985c9bb60353c4e00fa59",
+    "first_command_log_to_stop_log_s": 6.0480453,
+    "max_accepted_joint_tracking_deg": 3.5866855586359723
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_tcp_distance_from_start_mm": 95.06679105761778,
+    "max_actual_joint_delta_deg": 9.163256721747743
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "client_sha256": "a798ed2d5fbffd7fa38ac697f44e56ed09caa436046d47d20b753bb797e07d49"
+}

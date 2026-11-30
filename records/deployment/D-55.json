@@ -1,0 +1,22 @@
+{
+  "experiment_id": "D-55",
+  "date": "2026-11-12",
+  "realsense_device_count": 2,
+  "device_models": [
+    "RealSense D435I",
+    "RealSense D435I"
+  ],
+  "per_device_available_streams": [
+    "color",
+    "depth",
+    "infrared",
+    "accel",
+    "gyro"
+  ],
+  "windows_camera_status": "两组RGB/Depth均OK",
+  "existing_recorder_rgb_camera_count": 1,
+  "existing_recorder_device_binding": "first enumerated device; no explicit serial",
+  "actual_stream_capture_test": "未执行",
+  "dual_rgb_collection_implemented": false,
+  "robot_motion_commands": 0
+}

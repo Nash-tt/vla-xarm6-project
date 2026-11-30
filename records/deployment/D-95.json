@@ -1,0 +1,35 @@
+{
+  "experiment_id": "D-95",
+  "date": "2026-11-29",
+  "training_experiment": "E-17",
+  "status": "stopped_by_joint_tracking_guard",
+  "parameters": {
+    "joint_tracking_deg": 6.0,
+    "joint_workspace_deg": 20.0,
+    "speed_deg_s": 10.0,
+    "max_joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_workspace_mm": 150.0,
+    "seconds": 15.0
+  },
+  "checked": 98,
+  "executed_commands": 97,
+  "prediction_chunks": 2,
+  "final_rejection": "joint tracking target distance 6.333 deg exceeds 6.0",
+  "rejected_joint": "J6",
+  "target_minus_actual_deg": -6.333261948300197,
+  "command_log_to_stop_log_seconds": 6.6606396,
+  "stop_return_code": 0,
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "TCP_actual_start_to_end_mm": 107.94244526648114,
+    "max_actual_joint_start_to_end_deg": 12.634349636209294
+  },
+  "evidence_sha256": "58bcfd1a9b1a914f21f54e51c6b7fa3ce633c0f2d2b7784e20c3cc79f41253fe",
+  "client_sha256": "96d2fb318d91d4cd960f16f2a9fa7d870973def2f5e53576959810ff9c216989",
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "unit_tests_passed": 16
+}

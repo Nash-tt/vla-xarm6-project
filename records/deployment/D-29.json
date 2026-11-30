@@ -1,0 +1,481 @@
+{
+  "scope": "live observations, official inference, no motion commands",
+  "results": [
+    {
+      "tcp_read_ms": 0.061400001868605614,
+      "rgb_read_ms": 0.6287998985499144,
+      "ultrasound_read_ms": 18.392200116068125,
+      "assembly_ms": 1.4696998987346888,
+      "observation_ms": 20.555600058287382,
+      "rgb_age_ms": 0.0,
+      "ultrasound_age_ms": 23.6523,
+      "tcp_age_ms": 30.999999959021807,
+      "packet_index": 17090,
+      "request_ms": 4082.730900030583,
+      "total_ms": 4103.725099936128,
+      "request": 0,
+      "infer_ms": 232.89148998446763,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3849.8394100461155
+    },
+    {
+      "tcp_read_ms": 0.06690016016364098,
+      "rgb_read_ms": 0.8047998417168856,
+      "ultrasound_read_ms": 19.72589991055429,
+      "assembly_ms": 2.402900019660592,
+      "observation_ms": 23.00609997473657,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 15.6272,
+      "tcp_age_ms": 31.00000019185245,
+      "packet_index": 17285,
+      "request_ms": 5770.176599966362,
+      "total_ms": 5793.8209001440555,
+      "request": 1,
+      "infer_ms": 227.93666296638548,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 5542.239936999977
+    },
+    {
+      "tcp_read_ms": 0.04360009916126728,
+      "rgb_read_ms": 0.705700134858489,
+      "ultrasound_read_ms": 23.82100000977516,
+      "assembly_ms": 2.794099971652031,
+      "observation_ms": 27.36980002373457,
+      "rgb_age_ms": 46.99999978765845,
+      "ultrasound_age_ms": 46.0718,
+      "tcp_age_ms": 0.0,
+      "packet_index": 17558,
+      "request_ms": 3993.581500137225,
+      "total_ms": 4021.6604999732226,
+      "request": 2,
+      "infer_ms": 229.45320792496204,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3764.1282922122627
+    },
+    {
+      "tcp_read_ms": 0.028999987989664078,
+      "rgb_read_ms": 0.45059993863105774,
+      "ultrasound_read_ms": 20.316699985414743,
+      "assembly_ms": 2.5514999870210886,
+      "observation_ms": 23.352500051259995,
+      "rgb_age_ms": 16.00000006146729,
+      "ultrasound_age_ms": 8.1994,
+      "tcp_age_ms": 16.00000006146729,
+      "packet_index": 17744,
+      "request_ms": 3153.7174999248236,
+      "total_ms": 3177.68710013479,
+      "request": 3,
+      "infer_ms": 232.9944761004299,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2920.7230238243937
+    },
+    {
+      "tcp_read_ms": 0.030199997127056122,
+      "rgb_read_ms": 0.5425999406725168,
+      "ultrasound_read_ms": 18.943100003525615,
+      "assembly_ms": 2.4222000502049923,
+      "observation_ms": 21.94079989567399,
+      "rgb_age_ms": 16.00000006146729,
+      "ultrasound_age_ms": 44.0252,
+      "tcp_age_ms": 31.999999890103936,
+      "packet_index": 17885,
+      "request_ms": 3090.0596000719815,
+      "total_ms": 3112.5629998277873,
+      "request": 4,
+      "infer_ms": 235.25358503684402,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2854.8060150351375
+    },
+    {
+      "tcp_read_ms": 0.030399998649954796,
+      "rgb_read_ms": 0.4436001181602478,
+      "ultrasound_read_ms": 31.749599846079946,
+      "assembly_ms": 3.771000076085329,
+      "observation_ms": 35.999299958348274,
+      "rgb_age_ms": 30.999999959021807,
+      "ultrasound_age_ms": 25.3716,
+      "tcp_age_ms": 15.999999828636646,
+      "packet_index": 18035,
+      "request_ms": 4442.23939999938,
+      "total_ms": 4478.859599912539,
+      "request": 5,
+      "infer_ms": 235.12781294994056,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 4207.11158704944
+    },
+    {
+      "tcp_read_ms": 0.030899886041879654,
+      "rgb_read_ms": 0.7496001198887825,
+      "ultrasound_read_ms": 19.60149989463389,
+      "assembly_ms": 2.200599992647767,
+      "observation_ms": 22.58679992519319,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 2.0551,
+      "tcp_age_ms": 31.00000019185245,
+      "packet_index": 18245,
+      "request_ms": 3911.6879999637604,
+      "total_ms": 3934.870299883187,
+      "request": 6,
+      "infer_ms": 231.72087408602238,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3679.967125877738
+    },
+    {
+      "tcp_read_ms": 0.031700124964118004,
+      "rgb_read_ms": 0.7214001379907131,
+      "ultrasound_read_ms": 19.904399989172816,
+      "assembly_ms": 2.3036999627947807,
+      "observation_ms": 22.964600007981062,
+      "rgb_age_ms": 15.999999828636646,
+      "ultrasound_age_ms": 10.5306,
+      "tcp_age_ms": 47.0000000204891,
+      "packet_index": 18422,
+      "request_ms": 2892.639300087467,
+      "total_ms": 2916.1969998385757,
+      "request": 7,
+      "infer_ms": 222.44846797548234,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2670.1908321119845
+    },
+    {
+      "tcp_read_ms": 0.051999930292367935,
+      "rgb_read_ms": 0.7412999402731657,
+      "ultrasound_read_ms": 25.76769981533289,
+      "assembly_ms": 1.9936999306082726,
+      "observation_ms": 28.558699879795313,
+      "rgb_age_ms": 30.999999959021807,
+      "ultrasound_age_ms": 51.327,
+      "tcp_age_ms": 16.00000006146729,
+      "packet_index": 18551,
+      "request_ms": 3969.2739001475275,
+      "total_ms": 3998.3783999923617,
+      "request": 8,
+      "infer_ms": 239.2831458710134,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3729.990754276514
+    },
+    {
+      "tcp_read_ms": 0.05400017835199833,
+      "rgb_read_ms": 0.6162999197840691,
+      "ultrasound_read_ms": 18.394900020211935,
+      "assembly_ms": 2.2302998695522547,
+      "observation_ms": 21.299100015312433,
+      "rgb_age_ms": 14.999999897554517,
+      "ultrasound_age_ms": 0.42010000000000003,
+      "tcp_age_ms": 0.0,
+      "packet_index": 18740,
+      "request_ms": 2768.6501999851316,
+      "total_ms": 2790.5501001514494,
+      "request": 9,
+      "infer_ms": 247.12496995925903,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2521.5252300258726
+    },
+    {
+      "tcp_read_ms": 0.033499905839562416,
+      "rgb_read_ms": 0.5574000533670187,
+      "ultrasound_read_ms": 24.581100093200803,
+      "assembly_ms": 3.432400058954954,
+      "observation_ms": 28.60939991660416,
+      "rgb_age_ms": 15.999999828636646,
+      "ultrasound_age_ms": 52.5826,
+      "tcp_age_ms": 15.999999828636646,
+      "packet_index": 18869,
+      "request_ms": 2751.820700010285,
+      "total_ms": 2781.160900136456,
+      "request": 10,
+      "infer_ms": 242.06091999076307,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2509.7597800195217
+    },
+    {
+      "tcp_read_ms": 0.07160007953643799,
+      "rgb_read_ms": 0.49029989168047905,
+      "ultrasound_read_ms": 26.31479990668595,
+      "assembly_ms": 4.178199917078018,
+      "observation_ms": 31.059900065883994,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 41.5195,
+      "tcp_age_ms": 31.00000019185245,
+      "packet_index": 19001,
+      "request_ms": 4173.353299964219,
+      "total_ms": 4204.872600035742,
+      "request": 11,
+      "infer_ms": 229.2736009694636,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3944.0796989947557
+    },
+    {
+      "tcp_read_ms": 0.049999915063381195,
+      "rgb_read_ms": 0.7422999478876591,
+      "ultrasound_read_ms": 20.680699963122606,
+      "assembly_ms": 2.295800019055605,
+      "observation_ms": 23.77339988015592,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 29.7977,
+      "tcp_age_ms": 0.0,
+      "packet_index": 19190,
+      "request_ms": 3573.3075998723507,
+      "total_ms": 3597.660700092092,
+      "request": 12,
+      "infer_ms": 239.6639201324433,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3333.6436797399074
+    },
+    {
+      "tcp_read_ms": 0.04249997437000275,
+      "rgb_read_ms": 0.5863001570105553,
+      "ultrasound_read_ms": 21.876399870961905,
+      "assembly_ms": 2.4516000412404537,
+      "observation_ms": 24.960200069472194,
+      "rgb_age_ms": 14.999999897554517,
+      "ultrasound_age_ms": 84.0274,
+      "tcp_age_ms": 30.999999959021807,
+      "packet_index": 19361,
+      "request_ms": 3022.649200167507,
+      "total_ms": 3048.2578000519425,
+      "request": 13,
+      "infer_ms": 238.58224996365607,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2784.066950203851
+    },
+    {
+      "tcp_read_ms": 0.060399994254112244,
+      "rgb_read_ms": 1.0625000577419996,
+      "ultrasound_read_ms": 23.13959994353354,
+      "assembly_ms": 2.157700015231967,
+      "observation_ms": 26.424300158396363,
+      "rgb_age_ms": 31.999999890103936,
+      "ultrasound_age_ms": 55.9002,
+      "tcp_age_ms": 16.00000006146729,
+      "packet_index": 19502,
+      "request_ms": 3488.6547999922186,
+      "total_ms": 3515.6363998539746,
+      "request": 14,
+      "infer_ms": 233.1143741030246,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3255.540425889194
+    },
+    {
+      "tcp_read_ms": 0.041499966755509377,
+      "rgb_read_ms": 0.550700118765235,
+      "ultrasound_read_ms": 19.80439992621541,
+      "assembly_ms": 5.195499863475561,
+      "observation_ms": 25.597899919375777,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 119.3052,
+      "tcp_age_ms": 0.0,
+      "packet_index": 19667,
+      "request_ms": 3186.399699887261,
+      "total_ms": 3212.927700020373,
+      "request": 15,
+      "infer_ms": 249.9301261268556,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2936.469573760405
+    },
+    {
+      "tcp_read_ms": 0.04479987546801567,
+      "rgb_read_ms": 0.5646999925374985,
+      "ultrasound_read_ms": 19.89560015499592,
+      "assembly_ms": 1.5168997924774885,
+      "observation_ms": 22.024799836799502,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 2.6042,
+      "tcp_age_ms": 15.00000013038516,
+      "packet_index": 19826,
+      "request_ms": 3196.253100177273,
+      "total_ms": 3218.7449999619275,
+      "request": 16,
+      "infer_ms": 239.887016126886,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2956.366084050387
+    },
+    {
+      "tcp_read_ms": 0.04249997437000275,
+      "rgb_read_ms": 0.5642999894917011,
+      "ultrasound_read_ms": 23.52009993046522,
+      "assembly_ms": 4.357999889180064,
+      "observation_ms": 28.488900046795607,
+      "rgb_age_ms": 0.0,
+      "ultrasound_age_ms": 56.5955,
+      "tcp_age_ms": 0.0,
+      "packet_index": 19982,
+      "request_ms": 3230.6542000733316,
+      "total_ms": 3260.186299914494,
+      "request": 17,
+      "infer_ms": 249.86155005171895,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 2980.7926500216126
+    },
+    {
+      "tcp_read_ms": 0.029799994081258774,
+      "rgb_read_ms": 0.4670999478548765,
+      "ultrasound_read_ms": 19.079799996688962,
+      "assembly_ms": 2.554799895733595,
+      "observation_ms": 22.134300088509917,
+      "rgb_age_ms": 30.999999959021807,
+      "ultrasound_age_ms": 107.8602,
+      "tcp_age_ms": 30.999999959021807,
+      "packet_index": 20132,
+      "request_ms": 3367.1382998581976,
+      "total_ms": 3389.73639998585,
+      "request": 18,
+      "infer_ms": 228.89692219905555,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3138.241377659142
+    },
+    {
+      "tcp_read_ms": 0.0513000413775444,
+      "rgb_read_ms": 0.43000001460313797,
+      "ultrasound_read_ms": 21.048900205641985,
+      "assembly_ms": 2.8806000482290983,
+      "observation_ms": 24.41389998421073,
+      "rgb_age_ms": 15.00000013038516,
+      "ultrasound_age_ms": 1.2009,
+      "tcp_age_ms": 15.00000013038516,
+      "packet_index": 20285,
+      "request_ms": 3261.1549999564886,
+      "total_ms": 3286.116699920967,
+      "request": 19,
+      "infer_ms": 242.86588397808373,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 3018.289115978405
+    }
+  ],
+  "warmup_ms": 35338.436000049114,
+  "summary": {
+    "tcp_read_ms": {
+      "mean": 0.04490000428631902,
+      "p95": 0.06713515613228083,
+      "max": 0.07160007953643799
+    },
+    "rgb_read_ms": {
+      "mean": 0.6210150080733001,
+      "p95": 0.8176848525181415,
+      "max": 1.0625000577419996
+    },
+    "ultrasound_read_ms": {
+      "mean": 21.827919979114085,
+      "p95": 26.586539903655652,
+      "max": 31.749599846079946
+    },
+    "assembly_ms": {
+      "mean": 2.75805996498093,
+      "p95": 4.39987488789484,
+      "max": 5.195499863475561
+    },
+    "observation_ms": {
+      "mean": 25.256014987826347,
+      "p95": 31.30687006050721,
+      "max": 35.999299958348274
+    },
+    "rgb_age_ms": {
+      "mean": 18.550000002142042,
+      "p95": 32.749999884981676,
+      "max": 46.99999978765845
+    },
+    "ultrasound_age_ms": {
+      "mean": 38.933685000000004,
+      "p95": 108.43245000000002,
+      "max": 119.3052
+    },
+    "tcp_age_ms": {
+      "mean": 18.750000023283064,
+      "p95": 32.74999989662321,
+      "max": 47.0000000204891
+    },
+    "request_ms": {
+      "mean": 3566.3071400136687,
+      "p95": 4508.63625999773,
+      "max": 5770.176599966362
+    },
+    "total_ms": {
+      "mean": 3592.1806249883957,
+      "p95": 4544.607664924116,
+      "max": 5793.8209001440555
+    },
+    "infer_ms": {
+      "mean": 236.41856282483786,
+      "p95": 249.86497885547578,
+      "max": 249.9301261268556
+    },
+    "request_other_ms": {
+      "mean": 3329.888577188831,
+      "p95": 4273.868004546967,
+      "max": 5542.239936999977
+    }
+  },
+  "experiment_id": "D-29",
+  "date": "2026-10-31",
+  "model_experiment": "E-07",
+  "checkpoint": 9999,
+  "robot_motion_commands": 0,
+  "server_stopped_after_test": true,
+  "network": "ordinary WLAN address, official WebSocket client/server",
+  "limitations": [
+    "20次连续请求，无动作执行，不能作为实际段间运动间隔",
+    "TCP/RGB为后台缓存读取，年龄独立记录",
+    "request_other为编解码与通信等合计余量，未单独测上传或回传",
+    "预热包括首编译及通信，单列排除"
+  ]
+}

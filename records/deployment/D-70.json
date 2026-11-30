@@ -1,0 +1,152 @@
+{
+  "experiment": "D-70",
+  "date": "2026-11-13",
+  "format": "lerobot_v2.1",
+  "action_space": "joint",
+  "units": [
+    "rad",
+    "rad",
+    "rad",
+    "rad",
+    "rad",
+    "rad"
+  ],
+  "action_semantics": "absolute future measured robot state at approximately +1/15 second; not commanded targets",
+  "package_sha256": "d94ff85426109d8788fc85204cd6364aa4c8621d3c8145488a935a2a8e98b5a5",
+  "partitions": {
+    "train": {
+      "repo_id": "local/gello_rgb_joint_train_v1",
+      "frames": 15215,
+      "segments": 25,
+      "source_episodes": 24,
+      "reloaded_image_state_action_checks": 75,
+      "full_numeric_comparison": "passed",
+      "action_chunk_read_test": [
+        50,
+        6
+      ]
+    },
+    "validation": {
+      "repo_id": "local/gello_rgb_joint_validation_v1",
+      "frames": 3656,
+      "segments": 6,
+      "source_episodes": 6,
+      "reloaded_image_state_action_checks": 18,
+      "full_numeric_comparison": "passed",
+      "action_chunk_read_test": [
+        50,
+        6
+      ]
+    }
+  },
+  "chunk_verification": {
+    "action_horizon_test": 50,
+    "chunk_checks": 93,
+    "cross_episode_contamination": 0,
+    "tail_behavior": "repeat final action inside same segment"
+  },
+  "openpi_input_smoke": {
+    "train": {
+      "frames": 15215,
+      "checks": [
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        }
+      ]
+    },
+    "validation": {
+      "frames": 3656,
+      "checks": [
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        }
+      ]
+    },
+    "scope": "Actual dataset loader and image/delta/padding transforms only; not tokenizer, normalization, model forward, or training."
+  },
+  "review": "Original success review unchanged. No training, tokenizer or model-forward test. Train-only OpenPI normalization not computed."
+}

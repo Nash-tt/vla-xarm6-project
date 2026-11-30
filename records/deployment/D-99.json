@@ -1,0 +1,38 @@
+{
+  "experiment_id": "D-99",
+  "date": "2026-11-29",
+  "training_experiment": "E-17",
+  "status": "stopped_at_session_time_limit",
+  "parameters": {
+    "joint_tracking_deg": 6.0,
+    "joint_workspace_deg": 50.0,
+    "speed_deg_s": 30.0,
+    "acc_deg_s2": 30,
+    "max_joint_step_deg": 5.0,
+    "tcp_step_mm": 15.0,
+    "tcp_tracking_mm": 25,
+    "tcp_workspace_mm": 150.0,
+    "seconds": 15.0
+  },
+  "checked": 209,
+  "executed_commands": 209,
+  "prediction_chunks": 5,
+  "maxima": {
+    "tracking_deg": 2.5826437107352325,
+    "step_deg": 1.379398119108079,
+    "tcp_tracking_mm": 11.170679430648716,
+    "tcp_step_mm": 9.17083557150214
+  },
+  "command_log_to_stop_log_seconds": 14.9940034,
+  "stop_return_code": 0,
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "TCP_actual_start_to_end_mm": 113.05180092046001
+  },
+  "evidence_sha256": "d967297846f85c0bb95a2f0fdc99917dc0ae1e83266ff3fa563a5e808102cfe2",
+  "full_scan_completed": "not assessed",
+  "ultrasound_quality": "not evaluated",
+  "physical_motion_duration": "not measured"
+}

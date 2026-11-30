@@ -1,0 +1,39 @@
+{
+  "training_experiment": "E-21",
+  "evaluation_record": "D-92",
+  "validation_episodes": [
+    9,
+    11,
+    23,
+    49,
+    63,
+    73,
+    81,
+    85,
+    98,
+    113,
+    115,
+    118
+  ],
+  "validation_frames": 2154,
+  "checkpoints": {
+    "1500": {
+      "validation_loss": 0.039233047515153885,
+      "right_joint_mae": 0.04863545727061409,
+      "macro_episode_joint_mae": 0.024167905206483948,
+      "macro_episode_gripper_mae": 0.03043717371286282,
+      "elapsed_seconds": 245.25196042424068,
+      "report_sha256": "8ef4e353875134665dd4dffe4c901b8f227e527c1a5d2b8a349642981f364127"
+    },
+    "2999": {
+      "validation_loss": 0.04931805655360222,
+      "right_joint_mae": 0.046470088913186415,
+      "macro_episode_joint_mae": 0.023070605509765755,
+      "macro_episode_gripper_mae": 0.02899176592713967,
+      "elapsed_seconds": 239.55646524904296,
+      "report_sha256": "116be616d0ab11ca568ec1fd45719d2f641a33f2e97017dbc24ffe4460dcda94"
+    }
+  },
+  "details": "records/deployment/D-92.json",
+  "closed_loop_evaluated": false
+}

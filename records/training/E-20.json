@@ -1,0 +1,46 @@
+{
+  "experiment_id": "E-20",
+  "run_name": "E20",
+  "started_at": "2026-11-24; exact time not measured",
+  "configuration": {
+    "name": "tron2_pi05_lora",
+    "batch_size": 16,
+    "num_train_steps": 8000,
+    "seed": 42,
+    "num_workers": 16,
+    "model": "Pi0Config(action_dim=32, action_horizon=50, max_token_len=200, dtype='bfloat16', paligemma_variant='gemma_2b_lora', action_expert_variant='gemma_300m_lora', pi05=True, discrete_state_input=True, pytorch_compile_mode='max-autotune')",
+    "optimizer": "AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0)",
+    "lr_schedule": "CosineDecaySchedule(warmup_steps=200, peak_lr=2.5e-05, decay_steps=7999, decay_lr=2.5e-06)",
+    "ema_decay": null,
+    "save_interval": 2000,
+    "keep_period": 2000,
+    "log_interval": 10
+  },
+  "result_at_local_snapshot": {
+    "status": "stopped_after_committed_checkpoint_by_user_request",
+    "resumable_checkpoint": true,
+    "latest_verified_checkpoint": 6000,
+    "checkpoint_saved": true,
+    "configured_steps": 8000,
+    "last_logged_completed_steps_lower_bound": 6011
+  },
+  "packages": {
+    "versions": "未测量"
+  },
+  "source_sha256": "0c669b99dc089f8ac5ff68f2d50e400ea83250037bac178e296c852fd3c35538",
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "e63825806cff32f2a1e209d7a4f946771ef30bdba1546bcfacff34cba6ce2b71"
+    },
+    {
+      "name": "result.json",
+      "sha256": "6adfd2fd30e4362e462f145e1788a5a32df5b14ee74cc167d2921b8813f0e581"
+    },
+    {
+      "name": "train.log",
+      "sha256": "9ae410e203ec3049e089f7ceb7221131648a483fb55944a101e8964d0b8c0a2c"
+    }
+  ],
+  "checkpoint_save_seconds_from_log": []
+}

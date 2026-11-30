@@ -1,0 +1,65 @@
+{
+  "experiment_id": "D-56",
+  "date": "2026-11-12",
+  "scope": "fixed and wrist dual-RGB episode capture/alignment/export",
+  "roles": [
+    "fixed",
+    "wrist"
+  ],
+  "camera_models": [
+    "RealSense D435I",
+    "RealSense D435I"
+  ],
+  "serials_in_repository": false,
+  "binding_source": "A overview / B probe close-up visual identification; operator confirmation requested",
+  "local_tests_passed": 51,
+  "remote_tests_passed": 51,
+  "simultaneous_stream_probe": {
+    "width": 1280,
+    "height": 720,
+    "requested_fps": 30,
+    "USB": "3.2",
+    "frames_per_camera": [
+      106,
+      106
+    ]
+  },
+  "native_disk_recording": {
+    "fixed": {
+      "frames": 160,
+      "reported_drops": 0,
+      "read_error": null,
+      "writer_error": null,
+      "median_interval_ms": 33.3944
+    },
+    "wrist": {
+      "frames": 150,
+      "reported_drops": 0,
+      "read_error": null,
+      "writer_error": null,
+      "median_interval_ms": 33.3335
+    },
+    "all_workers_stopped": true
+  },
+  "image_keys": [
+    "observation.images.fixed",
+    "observation.images.wrist",
+    "observation.images.ultrasound"
+  ],
+  "dataset_schema": "gello_episode_v2",
+  "action_label_source": "future actual robot state (unchanged)",
+  "hardware_exposure_sync": false,
+  "full_robot_ultrasound_episode": "待现场验证",
+  "motion_commands_this_task": 0,
+  "capture_launchers_updated": true,
+  "capture_tasks_started": false,
+  "source_sha256": {
+    "robot/real_robot/gello_ufactory_mode6.py": "4eee9285fb1da0a6d003784ebdc9a109d111590f1e981fb17454798333290bfd",
+    "robot/real_robot/gello_episode_recorder.py": "49aafadf114dc0a992f0f651c9aaff50ffa2ecf6b29c6dae0230e49d647a9e8c",
+    "robot/real_robot/gello_collect_panel.py": "f20a7a55ae3e8aecaf58f6c7a1cfa65212e8e2b82e0d664861b84f725e76456c",
+    "tools/align_gello_episode.py": "f82c044057ec989e128a4c0c402fa018ba4484564c404eb771043e15d98ce3bb",
+    "tools/export_gello_episode.py": "b1354a759f03af32a76e962cf829965dfbc68a99e3998aecdaf5118dec069e21",
+    "robot/real_robot/test_gello_episode_recorder.py": "48bb63d12c5931137f3800072f5d49783d8ac4ccf9bf2fa141d82f84228b8b30",
+    "tools/test_align_gello_episode.py": "97a60ddc4b1f889c9dde29a1b56355fab6a9e26459ddb7d43b36823889e2c5db"
+  }
+}

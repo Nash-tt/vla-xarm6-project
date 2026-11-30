@@ -1,0 +1,40 @@
+{
+  "experiment_id": "D-38",
+  "date": "2026-11-03",
+  "scope": "user-requested disabling of startup TCP radius only",
+  "authorized_by_user": true,
+  "tcp_workspace_radius_mm": 0,
+  "startup_tcp_radius_check_enabled": false,
+  "automatic_duration_limit": false,
+  "launch_motion_enabled": false,
+  "actual_trial_result": {
+    "commands": 57,
+    "all_codes_zero": true,
+    "samples": 3317,
+    "last_actual_displacement_mm": 15.974732829885877,
+    "last_actual_euler_difference_norm_deg": 2.9638329250087576,
+    "max_actual_euler_difference_norm_deg": 2.9638329250087576,
+    "error": "orientation workspace exceeds 3 deg",
+    "tcp_radius_disabled_in_log": true
+  },
+  "local_tests_passed": 11,
+  "remote_tests_passed": 11,
+  "fresh_keypress_after_window_open_required": true,
+  "retained_limits": {
+    "joint_workspace_deg": 5,
+    "orientation_workspace_deg": 3,
+    "joint_tracking_deg": 2,
+    "joint_speed_deg_s": 2,
+    "scale": 0.2,
+    "tcp_step_mm": 3,
+    "tcp_tracking_mm": 25,
+    "force_n": 40,
+    "torque_nm": 5,
+    "watchdog_s": 0.5,
+    "leader_jump_deg_while_enabled": 5
+  },
+  "source_sha256": {
+    "robot/real_robot/gello_xarm6_teleop.py": "fe3b17ad3abf35d200dce205aa5c8466d1bccc58fd23e9a03df51fc7392da3b9",
+    "robot/real_robot/test_gello_xarm6_teleop.py": "257ca9273991339118f986532d65889546f3ea393ac4b1c0bced1155900bf827"
+  }
+}

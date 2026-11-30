@@ -1,0 +1,129 @@
+{
+  "experiment_id": "E-13",
+  "run_name": "pi0_gello_E13_smoke",
+  "started_at": "2026-11-21T07:08:31.749759+00:00",
+  "configuration": {
+    "name": "pi0_gello_rgb_joint_lora",
+    "batch_size": 1,
+    "num_train_steps": 3,
+    "seed": 42,
+    "num_workers": 0,
+    "model": {
+      "action_dim": 32,
+      "action_horizon": 50,
+      "max_token_len": 48,
+      "dtype": "bfloat16",
+      "paligemma_variant": "gemma_2b_lora",
+      "action_expert_variant": "gemma_300m_lora",
+      "pi05": false,
+      "discrete_state_input": false,
+      "pytorch_compile_mode": "max-autotune"
+    },
+    "optimizer": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "warmup_steps": 100,
+      "peak_lr": 2.5e-05,
+      "decay_steps": 10000,
+      "decay_lr": 2.5e-06
+    },
+    "ema_decay": null,
+    "save_interval": 1000,
+    "keep_period": null,
+    "log_interval": 1
+  },
+  "result_at_local_snapshot": {
+    "status": "smoke_passed",
+    "completed_steps": 3,
+    "finished_at": "2026-11-21T07:10:27.149702+00:00",
+    "elapsed_seconds_including_initialization_and_checkpoint": 120.40681410115212
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "lerobot": "0.1.0",
+    "torch": "2.7.1",
+    "numpy": "1.26.4"
+  },
+  "source_sha256": {
+    "gello_pi0_training.py": "06e2322d535ca184b6dee38c3094ba5863093516c7be9fde1e041d8fc31c7a21"
+  },
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "ea47c167b7ef48df82854dca27053445dc298ad4becca3be29601438ab12910b"
+    },
+    {
+      "name": "result.json",
+      "sha256": "8b3083b2cc33b2084e6fc631324f659b30bb82740c0e75c93e9ca8986c4edd52"
+    },
+    {
+      "name": "train.log",
+      "sha256": "06afc527b85827dd0ab830076a47bae15c3aca379873c236750c4177c290aac7"
+    }
+  ],
+  "checkpoint_save_seconds_from_log": [],
+  "actual_parameter_counts": {
+    "total": 3288036112,
+    "trainable": 53235744
+  },
+  "hardware_observation": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "total_MiB": 24576,
+    "free_before_MiB": 23297,
+    "driver": "580.82.09",
+    "sampled_in_run_used_MiB": 22843,
+    "scope": "single nvidia-smi sample, includes JAX preallocation and other processes; not peak live allocation"
+  },
+  "normalization": {
+    "state_rows": 18871,
+    "action_vectors": 943550,
+    "horizon": 50,
+    "all_six_axes_delta": true,
+    "sha256": "f551c0b427c6980aec776147b6150827834a05f41244b0b4de1740c3072e9e37"
+  },
+  "data": {
+    "repo_id": "gello_rgb_joint_all_train_v2",
+    "frames": 18871,
+    "source_episodes": 30,
+    "segments": 31,
+    "validation_partition": false,
+    "prompt": "Scan the workpiece using the ultrasound probe.",
+    "joint_units": "rad",
+    "ultrasound": false
+  },
+  "scope": {
+    "checkpoint_saved": false,
+    "formal_training_started": false,
+    "independent_evaluation": "not performed",
+    "smoke_metrics": [
+      {
+        "step": 1,
+        "seconds": 78.27529864478856,
+        "grad_norm": 5.0927910804748535,
+        "loss": 0.4289691746234894,
+        "param_norm": 1379.676025390625
+      },
+      {
+        "step": 2,
+        "seconds": 0.2573051662184298,
+        "grad_norm": 5.4071760177612305,
+        "loss": 0.46144065260887146,
+        "param_norm": 1379.676025390625
+      },
+      {
+        "step": 3,
+        "seconds": 0.2568631530739367,
+        "grad_norm": 11.232837677001953,
+        "loss": 1.5081613063812256,
+        "param_norm": 1379.676025390625
+      }
+    ]
+  }
+}

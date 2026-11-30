@@ -1,0 +1,107 @@
+{
+  "experiment_id": "D-25",
+  "date": "2026-10-15",
+  "training_experiment": "E-07",
+  "checkpoint": 9999,
+  "checkpoint_integrity": {
+    "files": 22,
+    "bytes": 6157429312,
+    "mismatches": [],
+    "all_match": true
+  },
+  "communication": "unmodified official OpenPI WebSocket + MessagePack",
+  "execution_components": [
+    "WebsocketClientPolicy",
+    "ActionChunkBroker",
+    "PolicyAgent",
+    "Runtime"
+  ],
+  "custom_queue": false,
+  "custom_smoothing": false,
+  "local_single_observation_checks": {
+    "scope": "single dataset observation, no robot; not independent evaluation",
+    "state": [
+      424.3179931640625,
+      -229.24000549316406,
+      270.5780029296875,
+      164.2397918701172,
+      16.82920265197754,
+      -92.21371459960938
+    ],
+    "requests": [
+      {
+        "request": 0,
+        "seconds": 28.270450459909625,
+        "shape": [
+          50,
+          6
+        ],
+        "first_target": [
+          424.3179904372515,
+          -229.02044269612418,
+          270.6290744946199,
+          164.21925069633056,
+          16.837022940513734,
+          -92.21373588824837
+        ],
+        "first_distance_mm": 0.2254243256528805,
+        "server_timing": {
+          "infer_ms": 28255.091164959595
+        }
+      },
+      {
+        "request": 1,
+        "seconds": 0.2149195949314162,
+        "shape": [
+          50,
+          6
+        ],
+        "first_target": [
+          424.3178556029825,
+          -229.01881756892567,
+          270.6255396489683,
+          164.22595902887562,
+          16.843829269208143,
+          -92.21382777527673
+        ],
+        "first_distance_mm": 0.22623849458463366,
+        "server_timing": {
+          "infer_ms": 209.0734699741006,
+          "prev_total_ms": 28270.66313708201
+        }
+      }
+    ]
+  },
+  "windows_recorded_observation_check": {
+    "scope": "recorded observation; no robot access",
+    "roundtrip_seconds": 35.975980600051116,
+    "shape": [
+      50,
+      6
+    ],
+    "first_target": [
+      424.3177247462212,
+      -228.94961814980425,
+      270.6516607811207,
+      164.22662504346783,
+      16.84053407240969,
+      -92.21398067948061
+    ],
+    "first_distance_mm": 0.2995836449298645,
+    "server_timing": {
+      "infer_ms": 262.97969301231205
+    }
+  },
+  "robot_motion_commands": 0,
+  "live_readiness": "ultrasound stale, 87065.019 seconds",
+  "deployment": "official client sources and dependencies on remote data drive; weights/JAX remain local",
+  "tests": {
+    "official_execution_adapter_local": 4,
+    "official_execution_adapter_remote": 4
+  },
+  "limitations": [
+    "recorded observation only, no independent evaluation",
+    "live shadow and execute not run; waiting for ultrasound restart",
+    "import-order bootstrap works but native segfault root cause not proven"
+  ]
+}

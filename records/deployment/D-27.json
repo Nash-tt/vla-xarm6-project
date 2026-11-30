@@ -1,0 +1,76 @@
+{
+  "experiment_id": "D-27",
+  "date": "2026-10-31",
+  "model_experiment": "E-07",
+  "checkpoint_step": 9999,
+  "test": "official WebSocket recorded-observation inference over ordinary WLAN path",
+  "robot_motion_commands": 0,
+  "linux_route": "wireless interface, not tailscale0",
+  "windows_route": "WLAN, on-link route",
+  "tcp_port_reachable": true,
+  "ping": {
+    "samples": 5,
+    "loss_percent": 0,
+    "rtt_ms_min": 2.907,
+    "rtt_ms_mean": 9.836,
+    "rtt_ms_max": 23.716
+  },
+  "warmup_excluded_seconds": 28.14071086095646,
+  "requests": [
+    {
+      "path": "lan",
+      "request": 0,
+      "roundtrip_seconds": 0.5550722000189126,
+      "policy_infer_seconds": 0.25093321478925645,
+      "finite": true,
+      "shape": [
+        50,
+        6
+      ]
+    },
+    {
+      "path": "lan",
+      "request": 1,
+      "roundtrip_seconds": 0.4956475000362843,
+      "policy_infer_seconds": 0.22224009898491204,
+      "finite": true,
+      "shape": [
+        50,
+        6
+      ]
+    },
+    {
+      "path": "lan",
+      "request": 2,
+      "roundtrip_seconds": 0.5085797000210732,
+      "policy_infer_seconds": 0.22655301191844046,
+      "finite": true,
+      "shape": [
+        50,
+        6
+      ]
+    }
+  ],
+  "mean_roundtrip_seconds": 0.51976646669209,
+  "mean_policy_infer_seconds": 0.233242108564203,
+  "mean_other_seconds": 0.28652435812788707,
+  "input_shapes_chw": {
+    "rgb": [
+      3,
+      720,
+      1280
+    ],
+    "ultrasound": [
+      3,
+      256,
+      256
+    ],
+    "state": [
+      6
+    ]
+  },
+  "array_payload_bytes": 2961432,
+  "tailscale_same_session_comparison": "connection failed; no valid paired results",
+  "scope": "three recorded-observation requests; no real sensors, robot motion or accuracy evaluation",
+  "evidence_sha256": "215f5606a7f36b315fb2c56df85f07082c9d07628beb00bb34af12dbf89b2f3a"
+}

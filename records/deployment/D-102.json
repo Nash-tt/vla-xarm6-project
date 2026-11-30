@@ -1,0 +1,28 @@
+{
+  "experiment_id": "D-102",
+  "date": "2026-11-29",
+  "scope": "read_only_check_of_user_started_run",
+  "parameters": {
+    "joint_workspace_deg": 100.0,
+    "joint_tracking_deg": 6.0,
+    "speed_deg_s": 50.0,
+    "acc_deg_s2": 50,
+    "tcp_workspace_mm": 800.0,
+    "tcp_tracking_mm": 50.0,
+    "tcp_step_mm": 15.0,
+    "max_joint_step_deg": 5.0,
+    "continuous": true
+  },
+  "checked": 634,
+  "executed_commands": 633,
+  "prediction_chunks": 13,
+  "rejected_joint": "J6",
+  "target_minus_anchor_deg": -100.21236911679294,
+  "target_minus_actual_deg": -1.566282824898628,
+  "command_log_to_stop_log_seconds": 45.5451517,
+  "stop_return_code": 0,
+  "robot_final_state": "not remeasured",
+  "evidence_sha256": "756937c4d46e7c4068dc31c89b644377db76e3331f187157f146665f20ce4605",
+  "new_motion_started": false,
+  "settings_changed": false
+}

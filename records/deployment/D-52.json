@@ -1,0 +1,22 @@
+{
+  "experiment_id": "D-52",
+  "date": "2026-11-08",
+  "read_only_diagnostic": {
+    "duration_s": 60.10899999999674,
+    "samples": 1785,
+    "successes": 1784,
+    "failures": 1,
+    "failure_code": -3002,
+    "failure_text": "Incorrect status packet!",
+    "failure_elapsed_s": 39.54700000002049,
+    "failure_read_ms": 47.0000000204891,
+    "mean_read_ms": 23.69243697503305,
+    "robot_connected": false,
+    "motor_register_writes": false
+  },
+  "ftdi_latency_timer_ms": 2,
+  "sdk_latency_constant_ms": 16,
+  "production_control_code_changed": false,
+  "root_physical_cause": "待核实",
+  "motion_restarted": false
+}

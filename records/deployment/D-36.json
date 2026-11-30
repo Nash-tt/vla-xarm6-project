@@ -1,0 +1,114 @@
+{
+  "experiment_id": "D-36",
+  "date": "2026-11-03",
+  "scope": "GELLO/xArm6 integration, driver repair, read-only probe and stationary shadow; execution pending",
+  "robot_motion_commands": 0,
+  "leader_register_writes": 0,
+  "robot_axis": 6,
+  "robot_error": 0,
+  "robot_warning": 0,
+  "driver": {
+    "provider": "FTDI",
+    "version": "2.12.36.20",
+    "original_package_sha256": "e8ebf401d06994183694d78e5855ed5ab026bdfa8c3d4e4ccde09ec238a0eaf1",
+    "catalogs_valid_microsoft_signature": true,
+    "device_error_before": 28,
+    "device_error_after": 0,
+    "assigned_port": "COM3",
+    "source": "https://www.ftdichip.cn/Drivers/VCP.htm"
+  },
+  "leader": {
+    "baudrate": 57600,
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "models": [
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1200,
+      1190
+    ],
+    "all_torque_disabled": true,
+    "preflight_samples": 30,
+    "mean_read_ms": 30.714210000004034
+  },
+  "force": {
+    "before_all_zero": true,
+    "confirmed_force_mode": 0,
+    "sampling_enabled_before": 0,
+    "sampling_enable_code": 0,
+    "sampling_after_nonzero": true,
+    "zeroing_or_force_control_changes": false
+  },
+  "shadow": {
+    "duration_between_samples_s": 119.8820806,
+    "samples": 3744,
+    "frequency_hz": 31.222347670866167,
+    "scale": 0.2,
+    "signs": [
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "leader_range_deg": [
+      0.08789062499999652,
+      0.08789062500000924,
+      0.08789062500000924,
+      0.0,
+      0.0,
+      0.08789062499999652
+    ],
+    "actual_joint_range_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "complete": true,
+    "failed": false,
+    "physical_axis_direction_verified": false
+  },
+  "software_tests": {
+    "local_passed": 5,
+    "remote_passed": 5
+  },
+  "planned_execution_limits": {
+    "motion_duration_s": 10,
+    "scale": 0.2,
+    "joint_speed_deg_s": 2,
+    "joint_workspace_deg": 5,
+    "joint_tracking_deg": 2,
+    "tcp_workspace_mm": 10,
+    "tcp_step_mm": 3,
+    "tcp_tracking_mm": 25,
+    "force_n": 40,
+    "torque_nm": 5,
+    "watchdog_s": 0.5,
+    "local_hold_key": "space"
+  },
+  "actual_execution_completed": false,
+  "execution_launcher_prepared_but_not_started": true,
+  "pending": [
+    "physical clearance and emergency-stop supervision confirmation",
+    "per-axis physical direction checks"
+  ],
+  "source_sha256": {
+    "tools/gello_preflight.py": "42e240d9c4d6cbdc9957083e386fd5ad27cb2b68334a5af295332618ffcff528",
+    "robot/real_robot/gello_xarm6_teleop.py": "0df0902243ae3d22d7b5c8e0562c159497fc6e221dc294c9d7e3854d0fe64c19",
+    "robot/real_robot/test_gello_xarm6_teleop.py": "3a696cf4ad1150ba18fd8e17f16615d074b74ab38d61498173853462147ff2b6"
+  }
+}

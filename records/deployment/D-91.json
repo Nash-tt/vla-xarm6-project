@@ -1,0 +1,74 @@
+{
+  "experiment_id": "D-91",
+  "date": "2026-11-24",
+  "checkpoint": 6000,
+  "fixes": [
+    "official quantile normalization inverse",
+    "official pi05 normalized-state tokenization",
+    "official first16 delta restoration"
+  ],
+  "transform_cpu_check": "passed",
+  "server_source_sha256": "c297b5f3c0a59a4cff183fe3ec14cce9fd6dc0b0b6fbb0e7155950c55f99b60f",
+  "service_running": true,
+  "port_listening": true,
+  "reason": "user clarified to continue and restart",
+  "http_after_fix_verified": true,
+  "robot_commands_sent": 0,
+  "final_validation": {
+    "health": {
+      "ready": true,
+      "execution_enabled": false
+    },
+    "observations": "episode0 frame0 real recorded state and RGB; loopback only",
+    "repeat_fixed_noise_equal": true,
+    "trials": [
+      {
+        "mode": "regression",
+        "shape": [
+          50,
+          18
+        ],
+        "finite": true,
+        "executable": false,
+        "total_ms": 150.55736526846886,
+        "inference_ms": 110.02859473228455,
+        "transport": {
+          "request_bytes": 1597805,
+          "body_receive_ms": 2.5914646685123444
+        }
+      },
+      {
+        "mode": "regression",
+        "shape": [
+          50,
+          18
+        ],
+        "finite": true,
+        "executable": false,
+        "total_ms": 133.41069221496582,
+        "inference_ms": 101.99438780546188,
+        "transport": {
+          "request_bytes": 1597807,
+          "body_receive_ms": 0.7649101316928864
+        }
+      },
+      {
+        "mode": "shadow",
+        "shape": [
+          50,
+          18
+        ],
+        "finite": true,
+        "executable": false,
+        "total_ms": 131.75613060593605,
+        "inference_ms": 101.35552659630775,
+        "transport": {
+          "request_bytes": 1597804,
+          "body_receive_ms": 0.7149837911128998
+        }
+      }
+    ]
+  },
+  "both_modes_warmed_before_ready": true,
+  "initial_unwarmed_shadow_inference_ms": 12008.92835
+}

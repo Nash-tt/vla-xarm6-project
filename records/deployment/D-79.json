@@ -1,0 +1,111 @@
+{
+  "experiment_id": "D-79",
+  "training_experiment": "E-17",
+  "checkpoint": 9999,
+  "date": "2026-11-22",
+  "state_action_space": "6 joint angles, rad",
+  "inputs": [
+    "fixed RGB",
+    "wrist RGB"
+  ],
+  "ultrasound": false,
+  "runs": {
+    "shadow_events": {
+      "action_checks": 225,
+      "accepted_checks": 5,
+      "executed_commands": 0,
+      "prediction_chunks": 5,
+      "prediction_targets": 250,
+      "reject_categories": {
+        "TCP_or_other": 7,
+        "joint_step": 34,
+        "joint_tracking": 179
+      },
+      "roundtrip_s": [
+        0.2809999999590218,
+        0.2029999999795109,
+        0.2029999999795109,
+        0.2190000000409782,
+        0.5929999999934807
+      ],
+      "mean_roundtrip_s": 0.2997999999905005,
+      "first_target_max_joint_delta_deg": 0.22008288543849053,
+      "last_rejection": "joint tracking target distance 10.838 deg exceeds 5.0",
+      "stop_return_code": null,
+      "evidence_sha256": "a28b413229d7951e01d1af3054c02e4835e6a55aa51c91eb2070e15f999c2adb"
+    },
+    "execute_events": {
+      "action_checks": 2,
+      "accepted_checks": 1,
+      "executed_commands": 1,
+      "prediction_chunks": 1,
+      "prediction_targets": 50,
+      "reject_categories": {
+        "TCP_or_other": 1
+      },
+      "roundtrip_s": [
+        0.2339999999385327
+      ],
+      "mean_roundtrip_s": 0.2339999999385327,
+      "first_target_max_joint_delta_deg": 0.27012019697287704,
+      "last_rejection": "TCP target displacement exceeds 3mm",
+      "stop_return_code": 0,
+      "evidence_sha256": "59f809828ca127263cef1484d69078feb61f0aa9e1e232576b4b0c42163a7673",
+      "command_log_to_stop_log_seconds": 0.0158393
+    },
+    "shadow_corrected_events": {
+      "action_checks": 225,
+      "accepted_checks": 3,
+      "executed_commands": 0,
+      "prediction_chunks": 5,
+      "prediction_targets": 250,
+      "reject_categories": {
+        "joint_step": 51,
+        "joint_tracking": 169,
+        "TCP_or_other": 2
+      },
+      "roundtrip_s": [
+        0.23400000005494803,
+        0.2029999999795109,
+        0.2029999999795109,
+        0.2029999999795109,
+        0.20400000002700835
+      ],
+      "mean_roundtrip_s": 0.2094000000040978,
+      "first_target_max_joint_delta_deg": 0.4707916433202238,
+      "last_rejection": "joint tracking target distance 8.694 deg exceeds 5.0",
+      "stop_return_code": null,
+      "evidence_sha256": "1c46b76f0acc221c466eab2a714a251593a0b86e6f09c5dbfffbafed6734cc35"
+    }
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "physical_motion_duration": "not measured",
+    "full_scan_completed": false
+  },
+  "offline_probe": {
+    "status": "offline_inference_passed",
+    "checkpoint_step": 9999,
+    "restore_seconds": 5.508574394974858,
+    "infer_seconds": [
+      26.672168023884296,
+      0.14621040085330606
+    ],
+    "action_shape": [
+      50,
+      6
+    ],
+    "first_target_max_joint_delta_deg": 0.9846116075905499,
+    "chunk_max_joint_step_deg": 1.029840578887201,
+    "robot_commands": 0
+  },
+  "limitations": [
+    "shadow acceptance compares stationary actual state to future targets; not model accuracy",
+    "initial execution used 3mm target-to-actual guard; corrected to separate command step 3mm and tracking 25mm",
+    "corrected code was shadow tested only; first target rejected by .333deg joint step cap",
+    "one accepted command does not prove completed movement or task success",
+    "cold and hot timing are same dataset sample, not independent evaluation"
+  ]
+}

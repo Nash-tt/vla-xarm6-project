@@ -1,0 +1,394 @@
+{
+  "dataset": "gello_rgb_joint_all_train_v2",
+  "frames": 18871,
+  "continuous_segments": 31,
+  "fps": 15,
+  "numeric_columns_sha256": "78519e62df47d6e0bbed7697ab64166553862a079c5ab8dc6be17a4b1a976097",
+  "numeric_sources": [
+    {
+      "name": "episode_000000.parquet",
+      "numeric_rows": 622
+    },
+    {
+      "name": "episode_000001.parquet",
+      "numeric_rows": 631
+    },
+    {
+      "name": "episode_000002.parquet",
+      "numeric_rows": 747
+    },
+    {
+      "name": "episode_000003.parquet",
+      "numeric_rows": 834
+    },
+    {
+      "name": "episode_000004.parquet",
+      "numeric_rows": 804
+    },
+    {
+      "name": "episode_000005.parquet",
+      "numeric_rows": 824
+    },
+    {
+      "name": "episode_000006.parquet",
+      "numeric_rows": 808
+    },
+    {
+      "name": "episode_000007.parquet",
+      "numeric_rows": 731
+    },
+    {
+      "name": "episode_000008.parquet",
+      "numeric_rows": 6
+    },
+    {
+      "name": "episode_000009.parquet",
+      "numeric_rows": 809
+    },
+    {
+      "name": "episode_000010.parquet",
+      "numeric_rows": 744
+    },
+    {
+      "name": "episode_000011.parquet",
+      "numeric_rows": 741
+    },
+    {
+      "name": "episode_000012.parquet",
+      "numeric_rows": 616
+    },
+    {
+      "name": "episode_000013.parquet",
+      "numeric_rows": 680
+    },
+    {
+      "name": "episode_000014.parquet",
+      "numeric_rows": 629
+    },
+    {
+      "name": "episode_000015.parquet",
+      "numeric_rows": 529
+    },
+    {
+      "name": "episode_000016.parquet",
+      "numeric_rows": 499
+    },
+    {
+      "name": "episode_000017.parquet",
+      "numeric_rows": 620
+    },
+    {
+      "name": "episode_000018.parquet",
+      "numeric_rows": 587
+    },
+    {
+      "name": "episode_000019.parquet",
+      "numeric_rows": 571
+    },
+    {
+      "name": "episode_000020.parquet",
+      "numeric_rows": 579
+    },
+    {
+      "name": "episode_000021.parquet",
+      "numeric_rows": 568
+    },
+    {
+      "name": "episode_000022.parquet",
+      "numeric_rows": 440
+    },
+    {
+      "name": "episode_000023.parquet",
+      "numeric_rows": 432
+    },
+    {
+      "name": "episode_000024.parquet",
+      "numeric_rows": 594
+    },
+    {
+      "name": "episode_000025.parquet",
+      "numeric_rows": 644
+    },
+    {
+      "name": "episode_000026.parquet",
+      "numeric_rows": 525
+    },
+    {
+      "name": "episode_000027.parquet",
+      "numeric_rows": 572
+    },
+    {
+      "name": "episode_000028.parquet",
+      "numeric_rows": 529
+    },
+    {
+      "name": "episode_000029.parquet",
+      "numeric_rows": 419
+    },
+    {
+      "name": "episode_000030.parquet",
+      "numeric_rows": 537
+    }
+  ],
+  "state_step_deg_max_axis_per_interval": {
+    "count": 18840,
+    "median": 0.2308723467774785,
+    "p95": 1.1618076646110815,
+    "p99": 1.8240401986093673,
+    "max": 4.47824085007554,
+    "threshold": 1.8,
+    "above_threshold_count": 199,
+    "above_threshold_fraction": 0.010562632696390658
+  },
+  "action_step_deg_max_axis_per_interval": {
+    "count": 18840,
+    "median": 0.23047278071103275,
+    "p95": 1.1618076646110815,
+    "p99": 1.8240401986093673,
+    "max": 4.47824085007554,
+    "threshold": 1.8,
+    "above_threshold_count": 199,
+    "above_threshold_fraction": 0.010562632696390658
+  },
+  "nominal_state_speed_deg_s_max_axis": {
+    "count": 18840,
+    "median": 3.4630852016621776,
+    "p95": 17.427114969166226,
+    "p99": 27.36060297914051,
+    "max": 67.1736127511331,
+    "threshold": 5.0,
+    "above_threshold_count": 7385,
+    "above_threshold_fraction": 0.3919851380042463
+  },
+  "nominal_J5_state_speed_deg_s": {
+    "count": 18840,
+    "median": 0.22775265787407517,
+    "p95": 6.992529106205611,
+    "p99": 16.02614413265366,
+    "max": 49.49839799055533,
+    "threshold": 5.0,
+    "above_threshold_count": 1351,
+    "above_threshold_fraction": 0.07170912951167728
+  },
+  "first_label_delta_deg_max_axis": {
+    "count": 18871,
+    "median": 0.2303293467384625,
+    "p95": 1.1614463476039882,
+    "p99": 1.8231530253380706,
+    "max": 4.47824085007554,
+    "threshold": 1.8,
+    "above_threshold_count": 199,
+    "above_threshold_fraction": 0.010545281119177574
+  },
+  "chunk50_max_delta_from_observation_deg": {
+    "count": 18871,
+    "median": 10.386866746324321,
+    "p95": 23.02219078628182,
+    "p99": 30.08607624478438,
+    "max": 39.895401319422106,
+    "threshold": 5.0,
+    "above_threshold_count": 16792,
+    "above_threshold_fraction": 0.8898309575539187
+  },
+  "first6_max_delta_from_observation_deg": {
+    "count": 18871,
+    "median": 1.415317648864192,
+    "p95": 5.3169641744910106,
+    "p99": 7.953527160161566,
+    "max": 14.883098314673674,
+    "threshold": 5.0,
+    "above_threshold_count": 1115,
+    "above_threshold_fraction": 0.05908536908483917
+  },
+  "per_axis_nominal_state_speed_deg_s": {
+    "J1": {
+      "count": 18840,
+      "median": 1.2195473517787019,
+      "p95": 9.593888613875011,
+      "p99": 14.705460206155191,
+      "max": 35.632226050837346,
+      "threshold": 5.0,
+      "above_threshold_count": 3262,
+      "above_threshold_fraction": 0.17314225053078555
+    },
+    "J2": {
+      "count": 18840,
+      "median": 0.5925872123903062,
+      "p95": 6.396097351086234,
+      "p99": 11.609125939335613,
+      "max": 44.87375374316786,
+      "threshold": 5.0,
+      "above_threshold_count": 1524,
+      "above_threshold_fraction": 0.08089171974522293
+    },
+    "J3": {
+      "count": 18840,
+      "median": 0.3119688903403324,
+      "p95": 7.300020807545003,
+      "p99": 14.324648900019314,
+      "max": 49.94524604153049,
+      "threshold": 5.0,
+      "above_threshold_count": 1706,
+      "above_threshold_fraction": 0.090552016985138
+    },
+    "J4": {
+      "count": 18840,
+      "median": 0.10398963011344414,
+      "p95": 7.306547053296944,
+      "p99": 17.294805325697176,
+      "max": 47.47029284483052,
+      "threshold": 5.0,
+      "above_threshold_count": 1297,
+      "above_threshold_fraction": 0.06884288747346072
+    },
+    "J5": {
+      "count": 18840,
+      "median": 0.22775265787407517,
+      "p95": 6.992529106205611,
+      "p99": 16.02614413265366,
+      "max": 49.49839799055533,
+      "threshold": 5.0,
+      "above_threshold_count": 1351,
+      "above_threshold_fraction": 0.07170912951167728
+    },
+    "J6": {
+      "count": 18840,
+      "median": 0.6401765554323701,
+      "p95": 15.73629737126134,
+      "p99": 25.11499238028732,
+      "max": 67.1736127511331,
+      "threshold": 5.0,
+      "above_threshold_count": 4397,
+      "above_threshold_fraction": 0.2333864118895966
+    }
+  },
+  "notes": [
+    "Numeric columns only; no image reads or robot connection.",
+    "No differencing across continuous segment boundaries; chunk tail repeats last action as in training.",
+    "Nominal sampled velocity = aligned adjacent angle difference times dataset fps, not a continuous physical velocity measurement.",
+    "Chunk offset >5deg is relative to original observation, not actual moving robot tracking error or hardware joint-limit violation."
+  ],
+  "recorded_prediction": {
+    "event_sha256": "e5da0775405eb72e45baa7b5bc711c8483999b9384ace1dd791ae7b59e9a87fc",
+    "actions_checked": [
+      {
+        "index": 0,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -0.556585077533118,
+        "target_delta_from_observation_deg": [
+          -0.0617225191277929,
+          0.07676336502730631,
+          0.4696529470179875,
+          -0.0007440080916012223,
+          -0.5565851223391567,
+          0.09241178549063442
+        ],
+        "executed": true,
+        "reason": null
+      },
+      {
+        "index": 1,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -0.9926261152365317,
+        "target_delta_from_observation_deg": [
+          -0.21459795447084964,
+          0.09776325712264662,
+          0.8762174540361837,
+          0.05603938652892567,
+          -1.1847389087499383,
+          -0.023164628450675403
+        ],
+        "executed": true,
+        "reason": null
+      },
+      {
+        "index": 2,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -1.72515931858087,
+        "target_delta_from_observation_deg": [
+          -0.3558982986586755,
+          0.11630333062584279,
+          1.361773974563014,
+          0.07634280097688026,
+          -2.130240524544402,
+          -0.03414460028381711
+        ],
+        "executed": true,
+        "reason": null
+      },
+      {
+        "index": 3,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -2.7194850126579353,
+        "target_delta_from_observation_deg": [
+          -0.5230397341399757,
+          0.14468901242371582,
+          1.9304801431641228,
+          0.10135050986012968,
+          -3.3084283750789494,
+          -0.08505106625522149
+        ],
+        "executed": true,
+        "reason": null
+      },
+      {
+        "index": 4,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -3.9074154589952856,
+        "target_delta_from_observation_deg": [
+          -0.7444967793851631,
+          0.18061014692061178,
+          2.550704537596726,
+          0.10927690491819254,
+          -4.666469990790641,
+          -0.1816454921823942
+        ],
+        "executed": true,
+        "reason": null
+      },
+      {
+        "index": 5,
+        "max_tracking_joint": "J5",
+        "signed_tracking_deg": -5.055120362514693,
+        "target_delta_from_observation_deg": [
+          -0.9990995785849509,
+          0.2612403545173262,
+          3.191288578819016,
+          0.14681973615849778,
+          -6.0850120440683915,
+          -0.2744158235357928
+        ],
+        "executed": false,
+        "reason": "joint tracking target distance 5.055 deg exceeds 5.0"
+      }
+    ],
+    "first6_nominal_J5_target_speed_deg_s": [
+      -9.422306796161724,
+      -14.182524236916956,
+      -17.672817758018205,
+      -20.37062423567538,
+      -21.278130799166256
+    ],
+    "first6_J5_target_delta_deg": [
+      -0.5565851223391567,
+      -1.1847389087499383,
+      -2.130240524544402,
+      -3.3084283750789494,
+      -4.666469990790641,
+      -6.0850120440683915
+    ],
+    "source_observation_state_rad": [
+      0.8294979929924011,
+      -0.3132520020008087,
+      -0.9118170142173767,
+      -3.298583984375,
+      0.6713050007820129,
+      2.4646599292755127
+    ]
+  },
+  "experiment_id": "D-84",
+  "date": "2026-11-22",
+  "audit_sha256": "e2b41821be32373224dbf7a78204b1b428b30aed5cc8cbc91bfa43d97b5678e5",
+  "script_sha256": "271c810c256e59b696020013152711efa9b7abfad628bf3296b368fd45627e33",
+  "robot_commands": 0
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "D-50",
+  "date": "2026-11-08",
+  "task_last_result": 1,
+  "startup_exception": "robot disconnected/error/warning",
+  "robot_connected": true,
+  "robot_state": 4,
+  "robot_mode": 0,
+  "controller_error": 24,
+  "controller_warning": 0,
+  "serial_port_ok": true,
+  "errors_cleared_by_agent": false,
+  "parameters_changed": false,
+  "motion_restarted": false
+}

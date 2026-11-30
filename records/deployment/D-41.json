@@ -1,0 +1,27 @@
+{
+  "experiment_id": "D-41",
+  "date": "2026-11-03",
+  "mode": "official follow algorithm adapted to six axes",
+  "scale": 1,
+  "smoothing_alpha": 0.99,
+  "actual_relative_joint_vector_norm_cap_rad": 0.05,
+  "custom_fixed_joint_speed_limit": false,
+  "application_cumulative_bounds_enabled": false,
+  "current_pose_alignment": true,
+  "local_hold_to_run": true,
+  "controller_collision_settings_changed": false,
+  "local_tests_passed": 21,
+  "remote_tests_passed": 21,
+  "shadow": {
+    "duration_s": 5,
+    "samples": 190,
+    "motion_commands": 0,
+    "failed": false
+  },
+  "actual_motion": "待现场验证",
+  "end_to_end_latency": "未测量",
+  "source_sha256": {
+    "robot/real_robot/gello_xarm6_teleop.py": "2a37f09adae6a0417c2595fa9d2be1ec9fa2806a68ffc154fbc05c132fde7385",
+    "robot/real_robot/test_gello_xarm6_teleop.py": "d7d0b3141bad7e9cd50b5b7cb5668de591cd646902f7ae5421b5cfa105e7f795"
+  }
+}

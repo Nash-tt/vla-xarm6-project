@@ -1,0 +1,32 @@
+{
+  "experiment_id": "D-89",
+  "training_experiment": "E-17",
+  "date": "2026-11-22",
+  "shadow_repeated_this_run": false,
+  "execution": {
+    "joint_workspace_deg": 15.0,
+    "max_joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_workspace_mm": 150.0,
+    "speed_deg_s": 10.0,
+    "acc_deg_s2": 20,
+    "checked": 10,
+    "executed_commands": 9,
+    "prediction_chunks": 1,
+    "final_rejection": "TCP tracking 25.372mm exceeds 25mm",
+    "stop_return_code": 0,
+    "first_command_log_to_stop_log_s": 0.5539801,
+    "evidence_sha256": "2c2d6388c281a5d9cdabb24636631ea1d20442e8f2ce3843c7831e0e826a214c"
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_tcp_distance_from_start_mm": 11.534445263535163,
+    "max_actual_joint_delta_deg": 2.978635689546611
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "unit_tests_passed": 14,
+  "client_sha256": "1b0e0b61b52fa5ebe953d15e4135600e1fcbea5a9e9b0dd6e1535a708a9635f7"
+}

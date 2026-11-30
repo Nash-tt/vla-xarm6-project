@@ -1,0 +1,35 @@
+{
+  "experiment_id": "D-45",
+  "date": "2026-11-05",
+  "requested_speed_deg_s": 90,
+  "requested_acc_deg_s2": 500,
+  "startup_commands": 20,
+  "startup_speed_rad_s": 0.2,
+  "startup_reset_on_each_engagement": true,
+  "mapping_verified": false,
+  "numeric_mapping_verified": true,
+  "direction_trial": true,
+  "local_tests_passed": 30,
+  "remote_tests_passed": 30,
+  "physical_motion": "待用户保持键操作后核实",
+  "site_clearance_confirmation": "用户明确回复现场已确认",
+  "source_sha256": {
+    "robot/real_robot/gello_ufactory_mode6.py": "bbe4f82a962147f01062a71e94c35b2b11b273035b3d9214b683059cae78fe71",
+    "robot/real_robot/test_gello_ufactory_mode6.py": "cfcc01b0a781441bd423e6393fd18bad967e25ac4254514f414b5af62b1c87a9",
+    "robot/config/gello_ufactory_official_speed_trial.json": "c9a5a30d7078a2613431348ef400f889217f9da86e744792cee1117f650e34ee"
+  },
+  "shadow": {
+    "duration_s": 5,
+    "samples": 146,
+    "motion_commands": 0,
+    "failed": false
+  },
+  "trial_task_registered": true,
+  "trial_task_started": true,
+  "launch": {
+    "running": true,
+    "latest_sample_execute": false,
+    "commands_observed_at_launch": 0,
+    "direction_trial": true
+  }
+}

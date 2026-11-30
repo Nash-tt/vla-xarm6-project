@@ -1,0 +1,63 @@
+{
+  "experiment_id": "D-93",
+  "date": "2026-11-29",
+  "training_experiment": "E-17",
+  "status": "stopped_by_joint_session_workspace_guard",
+  "robot_commands_sent": 67,
+  "inference_metadata": {
+    "action_space": "joint",
+    "units": "rad",
+    "action_dim": 6,
+    "ultrasound": false,
+    "vision_frozen": true
+  },
+  "robot_read_only_check": {
+    "connected": true,
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "force_sensor_read_code": 0,
+    "force_sensor_nonzero": true
+  },
+  "camera_enumeration": {
+    "count": 2,
+    "model": "Intel RealSense D435I",
+    "roles_match_bindings": true,
+    "live_frame_capture_not_yet_verified": false
+  },
+  "client_source_sha256": "1b0e0b61b52fa5ebe953d15e4135600e1fcbea5a9e9b0dd6e1535a708a9635f7",
+  "remote_client_hash_matches": true,
+  "execution_parameters": {
+    "seconds": 15,
+    "joint_workspace_deg": 15,
+    "speed_deg_s": 10,
+    "joint_step_deg": 1.8,
+    "joint_tracking_deg": 5,
+    "tcp_step_mm": 6,
+    "tcp_tracking_mm": 25,
+    "tcp_workspace_mm": 150
+  },
+  "onsite_readiness_pending": false,
+  "onsite_readiness_confirmed": true,
+  "shadow_repeated_this_run": false,
+  "execution": {
+    "checked": 68,
+    "executed": 67,
+    "prediction_chunks": 2,
+    "final_rejection": "joint session workspace exceeded",
+    "rejected_joint": "J5",
+    "rejected_target_delta_from_start_deg": -15.069628027333568,
+    "command_log_to_stop_log_seconds": 5.0146703,
+    "stop_return_code": 0,
+    "evidence_sha256": "da18df47a42fe22c00ee6c9f9878faf68fe647f1c1bd9105c3b6f0b4dd477c59"
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_TCP_start_to_end_distance_mm": 82.10055470548527,
+    "max_actual_joint_start_to_end_delta_deg": 13.730933560310174
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured"
+}

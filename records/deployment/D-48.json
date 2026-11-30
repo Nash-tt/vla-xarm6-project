@@ -1,0 +1,18 @@
+{
+  "experiment_id": "D-48",
+  "date": "2026-11-05",
+  "sdk_command_return_code": 1,
+  "controller_error": 24,
+  "controller_warning": 0,
+  "controller_error_title": "Speed Exceeds Limit",
+  "robot_state_after": 4,
+  "robot_mode_after": 0,
+  "last_requested_speed_rad_s": 0.2,
+  "last_requested_acc_deg_s2": 500,
+  "configured_speed_deg_s": 90,
+  "root_cause": "待核实；不能认定末条90度每秒触发",
+  "last_prior_pause_successful_commands": 15489,
+  "all_joint_directions_operator_confirmed": true,
+  "errors_cleared": false,
+  "motion_restarted": false
+}

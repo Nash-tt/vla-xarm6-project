@@ -1,0 +1,124 @@
+{
+  "experiment_id": "D-26-timing",
+  "chunk_count": 15,
+  "per_chunk": [
+    {
+      "chunk_index": 0,
+      "first_action_index": 0,
+      "observation_log_to_first_command_seconds": 37.1718084,
+      "server_policy_infer_seconds": 0.2691572370240465,
+      "remainder_not_separately_instrumented_seconds": 36.90265116297596
+    },
+    {
+      "chunk_index": 1,
+      "first_action_index": 50,
+      "observation_log_to_first_command_seconds": 15.2585399,
+      "server_policy_infer_seconds": 0.28161832492332906,
+      "remainder_not_separately_instrumented_seconds": 14.976921575076672
+    },
+    {
+      "chunk_index": 2,
+      "first_action_index": 100,
+      "observation_log_to_first_command_seconds": 5.9676198,
+      "server_policy_infer_seconds": 0.2392882100539282,
+      "remainder_not_separately_instrumented_seconds": 5.728331589946071
+    },
+    {
+      "chunk_index": 3,
+      "first_action_index": 150,
+      "observation_log_to_first_command_seconds": 9.2159735,
+      "server_policy_infer_seconds": 0.23733786004595459,
+      "remainder_not_separately_instrumented_seconds": 8.978635639954046
+    },
+    {
+      "chunk_index": 4,
+      "first_action_index": 200,
+      "observation_log_to_first_command_seconds": 9.1731552,
+      "server_policy_infer_seconds": 0.26297486294060946,
+      "remainder_not_separately_instrumented_seconds": 8.91018033705939
+    },
+    {
+      "chunk_index": 5,
+      "first_action_index": 250,
+      "observation_log_to_first_command_seconds": 9.2106514,
+      "server_policy_infer_seconds": 0.24421942594926804,
+      "remainder_not_separately_instrumented_seconds": 8.966431974050732
+    },
+    {
+      "chunk_index": 6,
+      "first_action_index": 300,
+      "observation_log_to_first_command_seconds": 8.3213947,
+      "server_policy_infer_seconds": 0.24013963306788355,
+      "remainder_not_separately_instrumented_seconds": 8.081255066932117
+    },
+    {
+      "chunk_index": 7,
+      "first_action_index": 350,
+      "observation_log_to_first_command_seconds": 9.2499905,
+      "server_policy_infer_seconds": 0.256838649045676,
+      "remainder_not_separately_instrumented_seconds": 8.993151850954323
+    },
+    {
+      "chunk_index": 8,
+      "first_action_index": 400,
+      "observation_log_to_first_command_seconds": 7.1786174,
+      "server_policy_infer_seconds": 0.24978871399071068,
+      "remainder_not_separately_instrumented_seconds": 6.92882868600929
+    },
+    {
+      "chunk_index": 9,
+      "first_action_index": 450,
+      "observation_log_to_first_command_seconds": 6.7645191,
+      "server_policy_infer_seconds": 0.2539706809911877,
+      "remainder_not_separately_instrumented_seconds": 6.5105484190088125
+    },
+    {
+      "chunk_index": 10,
+      "first_action_index": 500,
+      "observation_log_to_first_command_seconds": 6.1327224,
+      "server_policy_infer_seconds": 0.2537069850368425,
+      "remainder_not_separately_instrumented_seconds": 5.879015414963157
+    },
+    {
+      "chunk_index": 11,
+      "first_action_index": 550,
+      "observation_log_to_first_command_seconds": 5.8717391,
+      "server_policy_infer_seconds": 0.2542829249287024,
+      "remainder_not_separately_instrumented_seconds": 5.617456175071298
+    },
+    {
+      "chunk_index": 12,
+      "first_action_index": 600,
+      "observation_log_to_first_command_seconds": 6.8908174,
+      "server_policy_infer_seconds": 0.26482994004618376,
+      "remainder_not_separately_instrumented_seconds": 6.625987459953817
+    },
+    {
+      "chunk_index": 13,
+      "first_action_index": 650,
+      "observation_log_to_first_command_seconds": 7.3969241,
+      "server_policy_infer_seconds": 0.24931785103399307,
+      "remainder_not_separately_instrumented_seconds": 7.147606248966007
+    },
+    {
+      "chunk_index": 14,
+      "first_action_index": 700,
+      "observation_log_to_first_command_seconds": 12.1235548,
+      "server_policy_infer_seconds": 0.25025258399546146,
+      "remainder_not_separately_instrumented_seconds": 11.87330221600454
+    }
+  ],
+  "steady_14_mean_observation_to_command_seconds": 8.482587092857143,
+  "steady_14_mean_server_policy_infer_seconds": 0.2527547604321236,
+  "steady_14_mean_remainder_seconds": 8.229832332425019,
+  "mean_sdk_command_call_seconds": 0.0007600205333333334,
+  "observed_first_request_to_last_command_seconds": 205.7441753,
+  "limitations": [
+    "observation timestamp logged after acquisition, acquisition duration not measured",
+    "observation-to-command includes local bookkeeping, serialization, transport, response decode and precommand setup/checks",
+    "policy infer includes preprocessing and postprocessing, not GPU kernels alone",
+    "upload, network/server receive waiting and return transport not separately measured",
+    "server prev_total_ms includes waiting for next request and client playback; not pure server processing",
+    "SDK call duration does not measure physical movement completion"
+  ]
+}

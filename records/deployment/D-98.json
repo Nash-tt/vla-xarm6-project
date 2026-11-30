@@ -1,0 +1,32 @@
+{
+  "experiment_id": "D-98",
+  "date": "2026-11-29",
+  "training_experiment": "E-17",
+  "status": "stopped_by_tcp_command_step",
+  "parameters": {
+    "joint_tracking_deg": 6.0,
+    "joint_workspace_deg": 50.0,
+    "speed_deg_s": 30.0,
+    "acc_deg_s2": 30,
+    "max_joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_tracking_mm": 25,
+    "tcp_workspace_mm": 150.0,
+    "seconds": 15.0
+  },
+  "checked": 21,
+  "executed_commands": 20,
+  "prediction_chunks": 1,
+  "rejected_index": 20,
+  "final_rejection": "TCP command step 6.668mm exceeds 6mm",
+  "command_log_to_stop_log_seconds": 1.3009944,
+  "stop_return_code": 0,
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0
+  },
+  "evidence_sha256": "31f47437cbd01c919a997181083beec397b80ff3bbdcc32aba160d44ed8a18b6",
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured"
+}

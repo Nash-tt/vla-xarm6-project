@@ -1,0 +1,47 @@
+{
+  "experiment_id": "D-54",
+  "date": "2026-11-09",
+  "objective": "GELLO episode collection with future measured-state labels",
+  "label_source": "future actual robot state, not commanded target",
+  "recorded_robot_state": [
+    "joint_rad",
+    "TCP_mm_deg"
+  ],
+  "default_sensors": [
+    "RGB",
+    "ultrasound"
+  ],
+  "fps_alignment": 15,
+  "max_skew_ms": 100,
+  "min_free_gb": 5,
+  "local_tests_passed": 47,
+  "remote_tests_passed": 47,
+  "mock_GUI_smoke": {
+    "duration_s": 5,
+    "samples": 146,
+    "commands": 0,
+    "failed": false,
+    "real_robot_connected": false
+  },
+  "real_synchronized_episode": "未试录：COM3未识别且超声未更新",
+  "realsense_devices_enumerated": 1,
+  "initial_data_drive_free_bytes": 17584611328,
+  "installed_capture_dependencies": {
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "pyrealsense2": "2.59.1.11053"
+  },
+  "capture_tasks_registered": true,
+  "capture_tasks_running": false,
+  "actual_motion_commands_this_task": 0,
+  "lerobot_dataset_created": false,
+  "training_started": false,
+  "source_sha256": {
+    "robot/real_robot/gello_ufactory_mode6.py": "cd8b1e553e6534b02a47db3f7da55e3dfdcdcfefb4f34c80a5ceba2cd6546e36",
+    "robot/real_robot/gello_episode_recorder.py": "9fb71d2e254a8cc066485aab4cdfb0cd52b46a434e6400303ee00d34fa41d538",
+    "robot/real_robot/gello_collect_panel.py": "f49f8e0eec04d61de71ddbf43b03a810f705a755f08ede7cb358d04f6eb59da4",
+    "tools/align_gello_episode.py": "5116070012007a11b40e1139b5e29ba48f072f0739c23affab6ee0f93651f26c",
+    "tools/review_gello_episode.py": "95f1a4feec8634167a3d5244a4830d1151d468e99edafdb8df981ce65921fb67",
+    "tools/export_gello_episode.py": "259e601de2c9e39228acedefb59547a8ab4212ef618b5552037e5f29410c0a92"
+  }
+}

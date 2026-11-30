@@ -1,0 +1,63 @@
+{
+  "experiment_id": "D-86",
+  "training_experiment": "E-17",
+  "date": "2026-11-22",
+  "runs": {
+    "D86_shadow": {
+      "joint_step_deg": 1.8,
+      "tcp_step_mm": 6.0,
+      "tcp_workspace_mm": 100.0,
+      "speed_deg_s": 10.0,
+      "acc_deg_s2": 20,
+      "checked": 225,
+      "accepted_checks": 18,
+      "executed_commands": 0,
+      "prediction_chunks": 5,
+      "roundtrip_s": [
+        0.26500000001396984,
+        0.2029999999795109,
+        0.2029999999795109,
+        0.2190000000409782,
+        0.21899999992456287
+      ],
+      "final_rejection": "joint tracking target distance 7.459 deg exceeds 5.0",
+      "stop_return_code": null,
+      "evidence_sha256": "dc81b8e582fb5b6374e9282db3076859dfacebed5301db23195172553decf6cd"
+    },
+    "D86_execute": {
+      "joint_step_deg": 1.8,
+      "tcp_step_mm": 6.0,
+      "tcp_workspace_mm": 100.0,
+      "speed_deg_s": 10.0,
+      "acc_deg_s2": 20,
+      "checked": 57,
+      "accepted_checks": 56,
+      "executed_commands": 56,
+      "prediction_chunks": 2,
+      "roundtrip_s": [
+        0.26599999994505197,
+        0.26500000001396984
+      ],
+      "final_rejection": "joint session workspace exceeded",
+      "stop_return_code": 0,
+      "evidence_sha256": "0ec13b4bb91b5f0ddf656ecd567d89e036ac4d7e3d0cda5088cb6addf946a137",
+      "first_command_log_to_stop_log_s": 3.9381735,
+      "max_accepted_joint_tracking_deg": 2.2213183486958097
+    }
+  },
+  "rejected_target_session_joint_delta": {
+    "joint": "J5",
+    "signed_deg": -10.000999757891833
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_tcp_distance_from_start_mm": 49.52803644585632,
+    "max_actual_joint_delta_deg": 7.736018854076856
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "unit_tests_passed": 12,
+  "client_sha256": "a798ed2d5fbffd7fa38ac697f44e56ed09caa436046d47d20b753bb797e07d49"
+}

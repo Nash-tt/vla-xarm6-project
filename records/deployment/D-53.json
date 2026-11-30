@@ -1,0 +1,36 @@
+{
+  "experiment_id": "D-53",
+  "date": "2026-11-08",
+  "request": "J5再反过来",
+  "before_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+  ],
+  "after_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "local_tests_passed": 33,
+  "remote_tests_passed": 33,
+  "mapping_verified": false,
+  "J5_physical_retest": "待用户验证",
+  "motion_parameters_changed": false,
+  "communication_fault_fixed": false,
+  "launch_motion_enabled": false,
+  "launch_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ]
+}

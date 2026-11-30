@@ -1,0 +1,83 @@
+{
+  "experiment": "D-71",
+  "date": "2026-11-13",
+  "user_selection": "all completed source episodes for training; no validation partition",
+  "format": "lerobot_v2.1",
+  "action_space": "joint",
+  "validation_fraction": 0.0,
+  "partitions": {
+    "train": {
+      "repo_id": "local/gello_rgb_joint_train_v1",
+      "frames": 18871,
+      "segments": 31,
+      "source_episodes": 30,
+      "reloaded_image_state_action_checks": 93,
+      "full_numeric_comparison": "passed",
+      "action_chunk_read_test": [
+        50,
+        6
+      ]
+    }
+  },
+  "package_sha256": "d94ff85426109d8788fc85204cd6364aa4c8621d3c8145488a935a2a8e98b5a5",
+  "chunk_verification": {
+    "action_horizon_test": 50,
+    "chunk_checks": 93,
+    "cross_episode_contamination": 0,
+    "tail_behavior": "repeat final action inside same segment"
+  },
+  "openpi_input_smoke": {
+    "train": {
+      "frames": 18871,
+      "checks": [
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        },
+        {
+          "state": [
+            32
+          ],
+          "actions": [
+            50,
+            32
+          ],
+          "image": [
+            224,
+            224,
+            3
+          ],
+          "masked_missing_camera": true
+        }
+      ]
+    },
+    "scope": "Actual dataset loader and image/delta/padding transforms only; not tokenizer, normalization, model forward, or training."
+  },
+  "training_started": false
+}

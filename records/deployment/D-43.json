@@ -1,0 +1,21 @@
+{
+  "experiment_id": "D-43",
+  "date": "2026-11-03",
+  "candidate_per_joint_cap_deg": 1.8,
+  "joint_tracking_guard_deg": 2,
+  "joint_vector_cap_rad": 0.05,
+  "local_tests_passed": 23,
+  "remote_tests_passed": 23,
+  "old_log_analysis": {
+    "samples": 2492,
+    "commands": 2160,
+    "sample_interval_median_ms": 26.1271,
+    "command_vs_precommand_feedback_mean_max_joint_gap_deg": 0.32932021460082017,
+    "command_vs_precommand_feedback_max_joint_gap_deg": 1.8891597389052184,
+    "mapped_vs_feedback_max_joint_gap_deg": 12.907598267932832
+  },
+  "end_to_end_latency": "未测量",
+  "new_actual_motion": "未执行",
+  "direction_mapping_verified": false,
+  "auto_restart": false
+}

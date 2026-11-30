@@ -1,0 +1,53 @@
+{
+  "experiment_id": "E-21",
+  "checked_on": "2026-11-26",
+  "new_instance_GPU": "A100-SXM4-40GB",
+  "training_GPU": "A800-SXM4-80GB",
+  "checkpoint_byte_integrity_vs_original": "not verified; original copy digest unavailable",
+  "full_checkpoint_restore": "not tested",
+  "independent_evaluation": "12 held-out episodes evaluated offline in D-92",
+  "completed_marker": true,
+  "last_logged_step": 2990,
+  "last_logged_loss": 0.0026726629585027695,
+  "last20_logged_loss_mean": 0.004973778442945331,
+  "last20_logged_loss_min_max": [
+    0.0026726629585027695,
+    0.007992143742740154
+  ],
+  "all_logged_metrics_finite": true,
+  "recent_s_per_step": 3.545017844029935,
+  "sampled_peak_memory_MiB": 61347.0,
+  "gpu_samples_first_timestamp": "2026/11/25 15:44:28.403",
+  "gpu_samples_last_timestamp": "2026/11/25 18:46:47.135",
+  "checkpoints": [
+    {
+      "label": "1500",
+      "bytes": 32284023015,
+      "committed": true,
+      "items": {
+        "params": true,
+        "train_state": true,
+        "assets": true
+      },
+      "commit_unix_ns": 1795627059186491008,
+      "save_seconds": 27.188787088
+    },
+    {
+      "label": "2999",
+      "bytes": 32281533054,
+      "committed": true,
+      "items": {
+        "params": true,
+        "train_state": true,
+        "assets": true
+      },
+      "commit_unix_ns": 1795632401992278389,
+      "save_seconds": 27.45186026
+    }
+  ],
+  "freeze_audit_counts": {
+    "trainable_elements": 3353433872,
+    "frozen_elements": 0
+  },
+  "parameter_restore_bf16": "passed for 1500 and 2999"
+}

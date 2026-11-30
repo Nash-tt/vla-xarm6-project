@@ -1,0 +1,43 @@
+{
+  "experiment_id": "D-49",
+  "date": "2026-11-08",
+  "source": "用户最新报告J5反向，要求修改",
+  "before_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "after_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+  ],
+  "local_tests_passed": 33,
+  "remote_tests_passed": 33,
+  "read_only_robot_before_update": {
+    "state": 5,
+    "mode": 0,
+    "error": 0,
+    "warning": 0
+  },
+  "controller_errors_cleared_by_agent": false,
+  "speed_deg_s": 90,
+  "acc_deg_s2": 500,
+  "mapping_verified": false,
+  "J5_physical_retest": "待用户验证",
+  "launch_motion_enabled": false,
+  "launch_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+  ]
+}

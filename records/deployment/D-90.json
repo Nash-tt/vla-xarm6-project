@@ -1,0 +1,63 @@
+{
+  "experiment_id": "D-90",
+  "date": "2026-11-24",
+  "training_experiment": "E-20",
+  "checkpoint": 6000,
+  "scope": "existing loopback HTTP service; synthetic observations; no robot commands",
+  "service_modified": false,
+  "small_gzip_request_bytes": 3801,
+  "regression_trials_ms": [
+    {
+      "total": 135.69985,
+      "inference": 109.73424
+    },
+    {
+      "total": 130.34941,
+      "inference": 104.7332
+    },
+    {
+      "total": 131.1277,
+      "inference": 104.90137
+    }
+  ],
+  "large_gzip_request_bytes": 2792526,
+  "shadow_trials_ms": [
+    {
+      "total": 147.79086,
+      "inference": 106.61054,
+      "body_receive": 2.67566
+    },
+    {
+      "total": 135.44954,
+      "inference": 104.36165,
+      "body_receive": 1.90286
+    },
+    {
+      "total": 137.8138,
+      "inference": 105.48776,
+      "body_receive": 1.72863
+    }
+  ],
+  "large_payload_gzip_encode_ms": 162.93252,
+  "historical_real_uploads": [
+    {
+      "bytes": 2159565,
+      "body_receive_ms": 23392.73165
+    },
+    {
+      "bytes": 2167332,
+      "body_receive_ms": 42533.87819
+    },
+    {
+      "bytes": 2169883,
+      "body_receive_ms": 43530.83449
+    }
+  ],
+  "first_warmup_ms": 25629.33747,
+  "correctness_findings": [
+    "training uses quantile normalization; service action inverse uses std/mean",
+    "training discrete_state_input true; service builds pi0 prompt tokens without normalized state"
+  ],
+  "client_end_to_end_10s_reproduced": false,
+  "quality_evaluated": false
+}

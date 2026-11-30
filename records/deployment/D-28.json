@@ -1,0 +1,147 @@
+{
+  "scope": "read-only device processing benchmark, no inference or motion",
+  "initial_ultrasound_age_seconds": 1327817.3110335,
+  "allow_stale_read_only": true,
+  "sample_interval_seconds": 0.06666666666666667,
+  "startup_seconds": {
+    "realsense": 1.8759341000113636
+  },
+  "modes": {
+    "normal_cache_behavior": {
+      "rgb_latest_copy_ms": {
+        "count": 75,
+        "mean": 1.0874133619169395,
+        "median": 1.0597000364214182,
+        "p95": 1.5941600315272808,
+        "max": 1.7175001557916403
+      },
+      "rgb_age_ms": {
+        "count": 75,
+        "mean": 18.320000000918906,
+        "median": 16.00000006146729,
+        "p95": 31.999999890103936,
+        "max": 31.999999890103936
+      },
+      "ultrasound_latest_ms": {
+        "count": 75,
+        "mean": 1.3108226532737415,
+        "median": 0.9107999503612518,
+        "p95": 1.6860498348250985,
+        "max": 22.13349984958768
+      },
+      "ultrasound_age_ms": {
+        "count": 75,
+        "mean": 1327822926.4880934,
+        "median": 1327822925.7284,
+        "p95": 1327825162.34109,
+        "max": 1327825411.2001002
+      },
+      "state_chw_assembly_ms": {
+        "count": 75,
+        "mean": 4.114324006562431,
+        "median": 3.639700124040246,
+        "p95": 6.319300085306168,
+        "max": 11.349700158461928
+      },
+      "total_observation_ms": {
+        "count": 75,
+        "mean": 6.523840002094706,
+        "median": 5.619799951091409,
+        "p95": 9.721769997850059,
+        "max": 23.99299992248416
+      },
+      "distinct_packet_count": 1
+    },
+    "force_full_ultrasound_decode": {
+      "rgb_latest_copy_ms": {
+        "count": 75,
+        "mean": 1.0614426899701357,
+        "median": 0.9951000101864338,
+        "p95": 1.6069000586867332,
+        "max": 2.015799982473254
+      },
+      "rgb_age_ms": {
+        "count": 75,
+        "mean": 17.71999998949468,
+        "median": 15.999999828636646,
+        "p95": 31.999999890103936,
+        "max": 47.0000000204891
+      },
+      "ultrasound_latest_ms": {
+        "count": 75,
+        "mean": 4.326622659961383,
+        "median": 4.122199956327677,
+        "p95": 6.869950029067695,
+        "max": 7.321400102227926
+      },
+      "ultrasound_age_ms": {
+        "count": 75,
+        "mean": 1327827967.3287427,
+        "median": 1327827968.5454001,
+        "p95": 1327830202.27394,
+        "max": 1327830448.9098
+      },
+      "state_chw_assembly_ms": {
+        "count": 75,
+        "mean": 3.8253773283213377,
+        "median": 3.420799970626831,
+        "p95": 6.1846301425248384,
+        "max": 6.707200082018971
+      },
+      "total_observation_ms": {
+        "count": 75,
+        "mean": 9.226624003301064,
+        "median": 8.238699985668063,
+        "p95": 14.216929906979203,
+        "max": 15.000300016254187
+      },
+      "distinct_packet_count": 1
+    }
+  },
+  "errors": [
+    "robot connect: connect socket failed"
+  ],
+  "separate_ultrasound_decomposition": {
+    "index_tail_json_ms": {
+      "count": 75,
+      "mean": 0.6523013363281885,
+      "median": 0.520200002938509,
+      "p95": 1.0505699319764972,
+      "max": 1.2229999992996454
+    },
+    "packet_disk_read_ms": {
+      "count": 75,
+      "mean": 0.14162799653907618,
+      "median": 0.11030002497136593,
+      "p95": 0.2977799391373988,
+      "max": 0.5852000322192907
+    },
+    "amplitude_decode_ms": {
+      "count": 75,
+      "mean": 0.5075653176754713,
+      "median": 0.41790003888309,
+      "p95": 0.8055099751800296,
+      "max": 1.341500086709857
+    },
+    "resize_palette_copy_ms": {
+      "count": 75,
+      "mean": 2.54244533367455,
+      "median": 2.038600156083703,
+      "p95": 4.100250010378659,
+      "max": 4.332000156864524
+    }
+  },
+  "final_ultrasound_age_seconds": 1327830.8052302,
+  "real_time_ultrasound_available": false,
+  "limitations": [
+    "startup and steady-state timings are separate",
+    "latest() reads background RGB/TCP caches; data age differs from read processing time",
+    "force decode resets only benchmark object cache, never production code or hardware",
+    "separate ultrasound decomposition is not additive to separately measured production total",
+    "excludes logging, model request serialization and transport",
+    "archived packet timings do not establish real-time sensor freshness"
+  ],
+  "experiment_id": "D-28",
+  "date": "2026-10-31",
+  "conclusion": "仅图像处理基线：RGB实时，超声旧包，TCP连接失败；完整实时观测耗时未测量。state整理使用零占位，仅用于数组装配计时。"
+}

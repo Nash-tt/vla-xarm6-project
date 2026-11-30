@@ -1,0 +1,50 @@
+{
+  "scope": "raw joint input probe; not executable joint targets",
+  "normalization": "none; radians passed directly, padded to 32",
+  "output_units": "native model values, undefined for xArm6",
+  "task_delta_or_absolute_conversion": false,
+  "motion_commands": 0,
+  "results": [
+    {
+      "stage": "first_compile",
+      "seconds": 26.265035605989397,
+      "shape": [
+        50,
+        32
+      ],
+      "first_six_native_values": [
+        -0.15046358108520508,
+        0.47896790504455566,
+        -0.39858174324035645,
+        0.16244101524353027,
+        -0.929881751537323,
+        0.4464482069015503
+      ]
+    },
+    {
+      "stage": "warmed",
+      "seconds": 0.162585404003039,
+      "shape": [
+        50,
+        32
+      ],
+      "first_six_native_values": [
+        -0.032379865646362305,
+        0.723395586013794,
+        -0.288352370262146,
+        0.9922998547554016,
+        0.2813114523887634,
+        0.35805782675743103
+      ]
+    }
+  ],
+  "experiment_id": "D-32",
+  "date": "2026-10-31",
+  "weights": "official pi0_base unchanged",
+  "sensor_rgb_age_ms": 15.0,
+  "sensor_ultrasound_age_ms": 11.3838,
+  "input_joint_count": 6,
+  "model_state_dimension_after_padding": 32,
+  "transport_excluded": true,
+  "process_exited": true
+}

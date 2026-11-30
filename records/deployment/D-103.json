@@ -1,0 +1,23 @@
+{
+  "experiment_id": "D-103",
+  "date": "2026-11-29",
+  "scope": "read_only_fault_diagnosis_of_user_started_run",
+  "checked": 198,
+  "executed_commands": 197,
+  "failed_index": 197,
+  "api_return_code": 1,
+  "controller_error_from_console": 31,
+  "controller_error_meaning": "Collision Caused Abnormal Current",
+  "failed_candidate_safety": {
+    "tracking_deg": 0.3080198932383924,
+    "step_deg": 0.1723599058653603,
+    "tcp_tracking_mm": 3.286619993217324,
+    "tcp_step_mm": 1.6441578620262896
+  },
+  "stop_return_code": 0,
+  "evidence_sha256": "3b6c8cbd328a6cec3d7657435cca2f9efd1644999846ad23e67f2053269826eb",
+  "collision_physically_confirmed": false,
+  "controller_error_cleared": false,
+  "settings_changed": false,
+  "new_motion_started": false
+}

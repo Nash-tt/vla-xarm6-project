@@ -1,0 +1,101 @@
+{
+  "experiment_id": "D-37",
+  "date": "2026-11-03",
+  "scope": "GELLO operator-controlled execution window preparation",
+  "operator_confirmed_clearance_and_estop_supervision": true,
+  "initial_bounded_window": {
+    "completed": true,
+    "reason": "session time budget complete",
+    "samples": 3747,
+    "motion_commands": 0
+  },
+  "current_mode": "manual stop, waiting for local hold key at launch snapshot",
+  "configured_session_duration_s": 0,
+  "motion_duration_limit_s": null,
+  "windows_task_execution_time_limit": "PT0S",
+  "hold_key": "space",
+  "release_or_focus_loss_stops": true,
+  "local_tests_passed": 7,
+  "remote_tests_passed": 7,
+  "pre_execution_probe": {
+    "axis": 6,
+    "state": 5,
+    "mode": 0,
+    "error": 0,
+    "warning": 0,
+    "joint_limit": false,
+    "fk_actual_position_difference_mm": 0.00017599539676413974,
+    "force_n": 17.581261745554013,
+    "torque_nm": 0.6555506575941086
+  },
+  "motion_commands_at_launch_snapshot": 0,
+  "actual_following_result": "not yet measured",
+  "retained_limits": {
+    "scale": 0.2,
+    "joint_speed_deg_s": 2,
+    "joint_workspace_deg": 5,
+    "tcp_workspace_mm": 10,
+    "tcp_step_mm": 3,
+    "force_n": 40,
+    "torque_nm": 5,
+    "watchdog_s": 0.5
+  },
+  "source_sha256": {
+    "robot/real_robot/gello_xarm6_teleop.py": "e25050975c6807aff990c89fa3290a4e2c9e600aa13af8eb84b251d7d67aef5c",
+    "robot/real_robot/test_gello_xarm6_teleop.py": "b069b8222be0de776f3317a2ef20ae4e5b20ddb386ffd2f8c39fbde92d5649c2"
+  },
+  "first_manual_window": {
+    "complete": true,
+    "failed": true,
+    "samples": 1442,
+    "motion_commands": 0,
+    "reason": "leader jump exceeds 5 deg while not enabled",
+    "secondary_error": "deferred error close callback NameError; corrected before retry"
+  },
+  "latest_revision": {
+    "idle_reposition_allowed": true,
+    "active_jump_limit_deg": 5,
+    "error_close_callback_bound_reason": true,
+    "new_log_used": true,
+    "at_retry_launch_execute": false,
+    "actual_following_result": "pending operator trial"
+  },
+  "observed_following_attempt": {
+    "commands": 4,
+    "sdk_return_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "first_to_last_command_s": 0.1000317,
+    "last_feedback_displacement_mm": 0.016006653803965903,
+    "max_observed_joint_delta_deg": 0.01758980431051637,
+    "stop_reason": "deadman released or window focus lost; old logging cannot distinguish",
+    "complete_axis_direction_validation": false
+  },
+  "current_revision": {
+    "release": "pause without closing",
+    "focus_loss": "pause with separate reason",
+    "physical_key_state_check": true,
+    "failed_session_latched_and_error_retained": true,
+    "workspace_anchor_fixed_for_session": true,
+    "local_tests_passed": 9,
+    "remote_tests_passed": 9,
+    "latest_launch_enabled": false,
+    "latest_motion_result": "pending operator validation"
+  },
+  "pause_resume_following_attempt": {
+    "samples_before_error": 5439,
+    "commands": 93,
+    "all_sdk_codes_zero": true,
+    "first_to_last_command_span_s": 4.652665,
+    "last_actual_displacement_from_session_start_mm": 9.659539698066673,
+    "max_commanded_displacement_from_session_start_mm": 9.659539721307999,
+    "pause_events": 1,
+    "engagement_events": 2,
+    "pause_reason": "space released",
+    "stop_error": "target TCP workspace exceeds 10mm",
+    "window_retained_after_error": true
+  }
+}

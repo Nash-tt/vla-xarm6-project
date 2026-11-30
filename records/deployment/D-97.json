@@ -1,0 +1,36 @@
+{
+  "experiment_id": "D-97",
+  "date": "2026-11-29",
+  "training_experiment": "E-17",
+  "status": "stopped_by_joint_session_workspace",
+  "parameters": {
+    "joint_tracking_deg": 6.0,
+    "joint_workspace_deg": 20.0,
+    "speed_deg_s": 30.0,
+    "acc_deg_s2": 30,
+    "max_joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_tracking_mm": 25,
+    "tcp_workspace_mm": 150.0,
+    "seconds": 15.0
+  },
+  "checked": 103,
+  "executed_commands": 102,
+  "prediction_chunks": 3,
+  "rejected_index": 102,
+  "rejected_joint": "J5",
+  "target_minus_session_anchor_deg": -20.230992793138665,
+  "final_rejection": "joint session workspace exceeded",
+  "max_accepted_tracking_deg": 2.7840628526327094,
+  "command_log_to_stop_log_seconds": 7.1955516,
+  "stop_return_code": 0,
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "TCP_actual_start_to_end_mm": 117.90589977994483
+  },
+  "evidence_sha256": "db3d25e1348c26d6b6aee107d5421c0046206c6fb2a10c0995e645632b502e6c",
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured"
+}

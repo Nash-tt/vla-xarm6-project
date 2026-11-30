@@ -1,0 +1,14 @@
+{
+  "experiment_id": "D-57",
+  "date": "2026-11-12",
+  "task_last_result": 1,
+  "startup_failure": "COM3 FileNotFoundError(2)",
+  "present_ports": [
+    "COM1",
+    "COM2"
+  ],
+  "robot_connected_by_failing_process": false,
+  "episode_started": false,
+  "parameters_changed": false,
+  "motion_commands": 0
+}

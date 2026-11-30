@@ -1,0 +1,43 @@
+{
+  "experiment_id": "D-101",
+  "date": "2026-11-29",
+  "scope": "read_only_analysis_of_user_started_run",
+  "training_experiment": "E-17",
+  "parameters": {
+    "continuous": true,
+    "seconds": 0.0,
+    "speed_deg_s": 30.0,
+    "acc_deg_s2": 30,
+    "joint_tracking_deg": 6.0,
+    "joint_workspace_deg": 50.0,
+    "max_joint_step_deg": 5.0,
+    "tcp_step_mm": 15.0,
+    "tcp_tracking_mm": 50.0,
+    "tcp_workspace_mm": 800.0
+  },
+  "checked": 300,
+  "executed_commands": 299,
+  "prediction_chunks": 6,
+  "stop_return_code": 0,
+  "command_log_to_stop_log_seconds": 21.446947,
+  "last_rejection": "joint tracking target distance 6.743 deg exceeds 6.0",
+  "rejected_joint": "J6",
+  "last_eight_candidates": {
+    "first_index": 292,
+    "last_index": 299,
+    "elapsed_seconds": 0.46890670000000156,
+    "target_change_deg": -8.867997750969948,
+    "actual_read_change_deg": -2.538031145090997,
+    "mean_target_change_deg_s": -18.912073022138348,
+    "mean_actual_read_change_deg_s": -5.412657027700796,
+    "initial_target_minus_actual_deg": -0.412780980558594,
+    "final_target_minus_actual_deg": -6.742747586437545,
+    "error_growth_deg": -6.329966605878951
+  },
+  "max_nominal_target_speed_deg_s": 32.01382371045291,
+  "max_last_seven_nominal_target_acceleration_deg_s2": 136.2084259798021,
+  "events_sha256": "2a8cd989114b9a7c52d12f55a32d427174d91072415f8e13d2b482eed7fecb53",
+  "robot_final_state": "not remeasured in this analysis",
+  "new_motion_started": false,
+  "settings_changed": false
+}

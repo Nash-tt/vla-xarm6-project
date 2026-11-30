@@ -1,0 +1,120 @@
+{
+  "experiment_id": "E-21",
+  "status": "proposed_not_started",
+  "date": "2026-11-25",
+  "hardware_observed": {
+    "gpu": "A800-SXM4-80GB",
+    "gpu_memory_MiB": 81920,
+    "cpu_quota_cores": 30,
+    "host_memory_limit_GiB": 120,
+    "data_disk_available_approx_GiB": 81
+  },
+  "dataset_observed": {
+    "version": "2026-11-25 no_head 15hz",
+    "episodes": 121,
+    "frames": 23059,
+    "fps": 15,
+    "state_dim": 16,
+    "action_dim": 16,
+    "joints": 14,
+    "grippers": 2,
+    "camera_count": 3,
+    "raw_camera_shape": [
+      480,
+      640,
+      3
+    ],
+    "language_instruction": "pick up the doll and place it into the box",
+    "episode_length_min_median_max": [
+      124,
+      187,
+      377
+    ],
+    "numeric_and_timestamp_issues": 0,
+    "video_file_presence_checked": true,
+    "all_videos_decoded": false
+  },
+  "shape_audit_observed": {
+    "parameters": 3353433872,
+    "dtype": "float32",
+    "estimated_fp32_params_and_two_Adam_moments_bytes": 40241206464,
+    "estimate_not_measured_checkpoint_size": true
+  },
+  "planned": {
+    "base": "pi05_base",
+    "framework": "OpenPI JAX",
+    "source_commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+    "full_finetuning": true,
+    "language": "gemma_2b",
+    "action_expert": "gemma_300m",
+    "freeze_filter": "nnx.Nothing",
+    "trainable_parameters_expected": 3353433872,
+    "batch_size_candidate": 8,
+    "batch_size_not_memory_tested": true,
+    "steps": 10000,
+    "workers_candidate": 16,
+    "model_compute_dtype": "bfloat16",
+    "ema_decay": null,
+    "seed": 42,
+    "optimizer": {
+      "name": "AdamW",
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "name": "cosine",
+      "warmup_steps": 500,
+      "peak_lr": 1e-05,
+      "decay_steps": 9999,
+      "decay_lr": 1e-06
+    },
+    "action_horizon": 50,
+    "action_offsets_seconds": "i/15 for i in range(50)",
+    "delta_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "normalization": "quantile; recompute from training episodes after delta transform",
+    "prompt_discrete_state_input": true,
+    "model_action_dim": 32,
+    "episode_split_proposal": {
+      "train": 109,
+      "validation": 12,
+      "seed": 42
+    },
+    "checkpoint_save_interval": 2000,
+    "checkpoint_labels": [
+      2000,
+      4000,
+      6000,
+      8000,
+      9999
+    ],
+    "retention": "latest complete training checkpoint; do not keep all complete checkpoints on current disk",
+    "disk_recommendation": "at least 100 GiB free recommended for two-generation full checkpoint save headroom; no deletion or expansion performed"
+  },
+  "not_measured": [
+    "actual_training_GPU_peak",
+    "training_seconds_per_step",
+    "actual_checkpoint_size",
+    "independent_accuracy"
+  ],
+  "authorization_scope": "configuration investigation only; no training launched"
+}

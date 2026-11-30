@@ -1,0 +1,47 @@
+{
+  "experiment_id": "D-88",
+  "training_experiment": "E-17",
+  "date": "2026-11-22",
+  "shadow_repeated_this_run": false,
+  "initial_attempt": {
+    "camera_startup_failed": true,
+    "robot_commands": 0,
+    "error": "fixed frame did not arrive within 2000ms",
+    "viewer_background_process_found": true,
+    "viewer_closed_before_retry": true
+  },
+  "execution": {
+    "joint_step_deg": 1.8,
+    "tcp_step_mm": 6.0,
+    "tcp_workspace_mm": 150.0,
+    "speed_deg_s": 10.0,
+    "acc_deg_s2": 20,
+    "checked": 78,
+    "executed_commands": 77,
+    "prediction_chunks": 2,
+    "roundtrip_s": [
+      0.26599999994505197,
+      0.21799999999348074
+    ],
+    "final_rejection": "joint session workspace exceeded",
+    "stop_return_code": 0,
+    "evidence_sha256": "5e0568da84439f3b9e08aa0618da9c9f4d2caaa7515b3ac8a72d58068a5f44ad",
+    "first_command_log_to_stop_log_s": 5.3235317,
+    "max_accepted_joint_tracking_deg": 1.8085790880923511
+  },
+  "rejected_target_session_joint_delta": {
+    "joint": "J6",
+    "signed_deg": -10.177768415326353
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_tcp_distance_from_start_mm": 83.86424586194953,
+    "max_actual_joint_delta_deg": 9.552180473082558
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "unit_tests_passed": 13,
+  "client_sha256": "d6175d6bce0b84bfbefbfcad5e12304c0dac06a020d6a7381cbff359e3c2f0e4"
+}

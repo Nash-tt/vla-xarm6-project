@@ -1,0 +1,78 @@
+{
+  "experiment_id": "D-44",
+  "date": "2026-11-05",
+  "backend": "UFACTORY mode6 command path adaptation",
+  "planned": {
+    "robot_mode": 6,
+    "speed_deg_s": 5,
+    "acc_deg_s2": 20,
+    "fps": 30,
+    "scale": 1,
+    "alpha": 0.99
+  },
+  "mapping_verified": false,
+  "gripper_enabled": false,
+  "local_related_tests_passed": 29,
+  "remote_related_tests_passed": 29,
+  "physical_shadow": {
+    "preflight_samples": 60,
+    "preflight_complete": true,
+    "mean_read_ms": 22.848365001361042,
+    "leader_torque_all_off": true,
+    "robot_state": 5,
+    "robot_mode": 0,
+    "errors": 0,
+    "warnings": 0,
+    "readonly_panel_running": true,
+    "latest_sample_execute": false
+  },
+  "physical_mode6_motion": "未执行",
+  "end_to_end_latency": "未测量",
+  "robot_write_commands_this_task": 0,
+  "auto_startup_motion": false,
+  "old_mode1_task_preserved": true,
+  "read_only_task_registered": true,
+  "read_only_task_started": true,
+  "source_sha256": {
+    "robot/real_robot/gello_ufactory_mode6.py": "b898ce2f09c36028e826465b62cdcaddd8df33db6f445d240bf4523e9345b302",
+    "robot/real_robot/test_gello_ufactory_mode6.py": "9c0c0880132153cf90535032fd742b06b131c71339cd46b0796e1476d2735279",
+    "robot/config/gello_ufactory_mode6.json": "728ef2261f2d7cb185b1cde41febe65cc8726970db8b016b02f3a8319fa639db"
+  },
+  "axis1_readonly_snapshot": {
+    "samples": 3029,
+    "duration_s": 100.76,
+    "leader_peak_to_peak_deg": [
+      96.592,
+      11.602,
+      16.26,
+      24.434,
+      25.049,
+      12.744
+    ],
+    "robot_peak_to_peak_deg": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "enabled_samples": 0,
+    "assessment": "第1通道主导变化，与底座操作初步一致；其他轴有带动，正方向未验证"
+  },
+  "operator_numeric_mapping_check": {
+    "reported_complete": true,
+    "signs": [
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "relative_scale": 1,
+    "source": "用户逐轴查看窗口后确认",
+    "physical_reference_alignment": "待确认",
+    "real_motion_direction_verified": false
+  }
+}

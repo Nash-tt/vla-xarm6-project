@@ -1,0 +1,36 @@
+{
+  "experiment_id": "D-40",
+  "date": "2026-11-03",
+  "authorized_nominal_joint_speed_deg_s": 5,
+  "compatibility_default_speed_deg_s": 2,
+  "scale": 0.2,
+  "joint_workspace_deg": 15,
+  "orientation_workspace_deg": 15,
+  "tcp_workspace_mm": 0,
+  "duration_s": 0,
+  "local_tests_passed": 19,
+  "remote_tests_passed": 19,
+  "usb_read_only_comparison": {
+    "samples_each": 60,
+    "latency_timer_before_ms": 16,
+    "latency_timer_after_ms": 2,
+    "mean_read_before_ms": 30.460904999987786,
+    "mean_read_after_ms": 23.020814999942257,
+    "both_completed": true
+  },
+  "previous_D39_snapshot": {
+    "motion_commands": 2215,
+    "pause_reason": "joint workspace exceeds 15 deg",
+    "range_recovery_observed": false
+  },
+  "actual_motion_at_new_speed": {
+    "commands_at_latest_range_pause": 1042,
+    "pause_reason": "joint workspace exceeds 15 deg",
+    "range_recovered_observed": true,
+    "latest_resume_requests": "blocked: mapped target still outside original workspace",
+    "joint6_actual_relative_deg": 14.992815808306302,
+    "joint6_mapped_relative_deg": 30.18030412899579
+  },
+  "end_to_end_latency": "未测量",
+  "automatic_motion_on_launch": false
+}

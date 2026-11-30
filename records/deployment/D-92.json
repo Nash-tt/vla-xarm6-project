@@ -1,0 +1,435 @@
+{
+  "experiment_id": "D-92",
+  "training_experiment": "E-21",
+  "date": "2026-11-26",
+  "status": "complete",
+  "validation_episodes": [
+    9,
+    11,
+    23,
+    49,
+    63,
+    73,
+    81,
+    85,
+    98,
+    113,
+    115,
+    118
+  ],
+  "validation_anchors": 2154,
+  "valid_future_targets_per_checkpoint": 93000,
+  "training_overlap": false,
+  "evaluation_batch_size": 8,
+  "action_sampling_steps": 10,
+  "units": {
+    "joints": "dataset raw units; metadata does not declare radians",
+    "grippers": "dataset raw gripper units"
+  },
+  "source_sha256": "2a92d90e999238c30639d99d077fc17789509f4a88e19c779a068004aa37dfbf",
+  "dataset_info_sha256": "bdbc1c60203a58a602ba3860c36537ffd5f0c921a38214c1e583a6fd737424c0",
+  "norm_stats_sha256": "8e36d353cd9e7b0be61db2688dc225eaf89770026cf47e6e56f4e191dd9980e5",
+  "noise_scheme": "one deterministic draw keyed by seed, episode, frame; shared across checkpoints",
+  "checkpoints": {
+    "1500": {
+      "validation_loss": 0.039233047515153885,
+      "metrics": {
+        "joints": {
+          "mae": 0.024404562636454904,
+          "rmse": 0.054247799949351555,
+          "p95_absolute": 0.11834264626117647,
+          "per_dimension_mae": [
+            0.000332842073563158,
+            0.00012700929560875875,
+            0.00021727230444692133,
+            0.0002673027969257626,
+            5.760966894008485e-05,
+            8.460979043043085e-05,
+            0.00012903008615478635,
+            0.05035432140140179,
+            0.036702223119350605,
+            0.03527342348929661,
+            0.07363766225014726,
+            0.039030145850808697,
+            0.05483688540735073,
+            0.05061353937594291
+          ]
+        },
+        "grippers": {
+          "mae": 0.03084939860435387,
+          "rmse": 0.12314140660210006,
+          "p95_absolute": 0.1590242909369535,
+          "per_dimension_mae": [
+            4.609087580815462e-09,
+            0.061698792599619794
+          ]
+        },
+        "first_target_joints_mae": 0.0035418504212597515,
+        "first_target_grippers_mae": 0.006909774570395668,
+        "by_offset": {
+          "0": {
+            "count": 2154,
+            "joint_mae": 0.0035418504212597515,
+            "gripper_mae": 0.006909774570395668
+          },
+          "4": {
+            "count": 2106,
+            "joint_mae": 0.009153911102064084,
+            "gripper_mae": 0.013119682866736194
+          },
+          "14": {
+            "count": 1986,
+            "joint_mae": 0.021671960687255673,
+            "gripper_mae": 0.02589065268851604
+          },
+          "29": {
+            "count": 1806,
+            "joint_mae": 0.03103044839183126,
+            "gripper_mae": 0.03635144986130787
+          },
+          "49": {
+            "count": 1566,
+            "joint_mae": 0.0336366460482183,
+            "gripper_mae": 0.054330870530897774
+          }
+        }
+      },
+      "left_joint_mae": 0.00017366800229570036,
+      "right_joint_mae": 0.04863545727061409,
+      "macro_episode_joint_mae": 0.024167905206483948,
+      "macro_episode_gripper_mae": 0.03043717371286282,
+      "per_episode": [
+        {
+          "episode": 9,
+          "anchors": 187,
+          "loss": 0.05149355158209801,
+          "joint_mae": 0.01989773037183806,
+          "gripper_mae": 0.029457442248089674
+        },
+        {
+          "episode": 11,
+          "anchors": 196,
+          "loss": 0.09678398072719574,
+          "joint_mae": 0.03487567798483266,
+          "gripper_mae": 0.03750560878306348
+        },
+        {
+          "episode": 23,
+          "anchors": 213,
+          "loss": 0.0224978718906641,
+          "joint_mae": 0.02291746940971027,
+          "gripper_mae": 0.022292075745038532
+        },
+        {
+          "episode": 49,
+          "anchors": 193,
+          "loss": 0.02822430245578289,
+          "joint_mae": 0.027144203305150393,
+          "gripper_mae": 0.022367528608197837
+        },
+        {
+          "episode": 63,
+          "anchors": 175,
+          "loss": 0.052177123725414276,
+          "joint_mae": 0.02063904415829643,
+          "gripper_mae": 0.01782816401979766
+        },
+        {
+          "episode": 73,
+          "anchors": 174,
+          "loss": 0.027317848056554794,
+          "joint_mae": 0.022954204265630274,
+          "gripper_mae": 0.027387125372153032
+        },
+        {
+          "episode": 81,
+          "anchors": 186,
+          "loss": 0.042984627187252045,
+          "joint_mae": 0.026754358443255574,
+          "gripper_mae": 0.05688405218308871
+        },
+        {
+          "episode": 85,
+          "anchors": 162,
+          "loss": 0.025554105639457703,
+          "joint_mae": 0.024994097589776484,
+          "gripper_mae": 0.018260853787653318
+        },
+        {
+          "episode": 98,
+          "anchors": 186,
+          "loss": 0.0369609110057354,
+          "joint_mae": 0.02177491884943264,
+          "gripper_mae": 0.05694368155517152
+        },
+        {
+          "episode": 113,
+          "anchors": 153,
+          "loss": 0.025347130373120308,
+          "joint_mae": 0.02018023279385325,
+          "gripper_mae": 0.025874966839778298
+        },
+        {
+          "episode": 115,
+          "anchors": 145,
+          "loss": 0.023153536021709442,
+          "joint_mae": 0.019443527740652628,
+          "gripper_mae": 0.021860375660448024
+        },
+        {
+          "episode": 118,
+          "anchors": 184,
+          "loss": 0.030110731720924377,
+          "joint_mae": 0.028439397565378718,
+          "gripper_mae": 0.0285842097518737
+        }
+      ],
+      "elapsed_seconds": 245.25196042424068,
+      "report_sha256": "8ef4e353875134665dd4dffe4c901b8f227e527c1a5d2b8a349642981f364127"
+    },
+    "2999": {
+      "validation_loss": 0.04931805655360222,
+      "metrics": {
+        "joints": {
+          "mae": 0.02331996262848671,
+          "rmse": 0.05244435864965925,
+          "p95_absolute": 0.11115554548953412,
+          "per_dimension_mae": [
+            0.000320934613424347,
+            0.0001206732807095633,
+            0.00021983987621741332,
+            0.0002615669824214505,
+            5.565314677628786e-05,
+            8.362787558466263e-05,
+            0.00012655863137464308,
+            0.048560038841745215,
+            0.035390679607461326,
+            0.03329948153192474,
+            0.06830772511361945,
+            0.03832685826235277,
+            0.05327316952558148,
+            0.0481326695096199
+          ]
+        },
+        "grippers": {
+          "mae": 0.02923296192151666,
+          "rmse": 0.11899322452230948,
+          "p95_absolute": 0.14846110386765596,
+          "per_dimension_mae": [
+            3.1663320224771008e-09,
+            0.058465920676701186
+          ]
+        },
+        "first_target_joints_mae": 0.0030299273695754123,
+        "first_target_grippers_mae": 0.005349443851889741,
+        "by_offset": {
+          "0": {
+            "count": 2154,
+            "joint_mae": 0.0030299273695754123,
+            "gripper_mae": 0.005349443851889741
+          },
+          "4": {
+            "count": 2106,
+            "joint_mae": 0.008318969986331127,
+            "gripper_mae": 0.011278353749903743
+          },
+          "14": {
+            "count": 1986,
+            "joint_mae": 0.020089933431015956,
+            "gripper_mae": 0.023921765493320896
+          },
+          "29": {
+            "count": 1806,
+            "joint_mae": 0.029670575165417958,
+            "gripper_mae": 0.034233948761095784
+          },
+          "49": {
+            "count": 1566,
+            "joint_mae": 0.033257139004472094,
+            "gripper_mae": 0.05457301978076765
+          }
+        }
+      },
+      "left_joint_mae": 0.00016983634378690964,
+      "right_joint_mae": 0.046470088913186415,
+      "macro_episode_joint_mae": 0.023070605509765755,
+      "macro_episode_gripper_mae": 0.02899176592713967,
+      "per_episode": [
+        {
+          "episode": 9,
+          "anchors": 187,
+          "loss": 0.05829181894659996,
+          "joint_mae": 0.01891094590758121,
+          "gripper_mae": 0.027525287371975567
+        },
+        {
+          "episode": 11,
+          "anchors": 196,
+          "loss": 0.12057150900363922,
+          "joint_mae": 0.03515431640807602,
+          "gripper_mae": 0.037231929528992416
+        },
+        {
+          "episode": 23,
+          "anchors": 213,
+          "loss": 0.02407086081802845,
+          "joint_mae": 0.02211581907326959,
+          "gripper_mae": 0.014304934123561094
+        },
+        {
+          "episode": 49,
+          "anchors": 193,
+          "loss": 0.03510810062289238,
+          "joint_mae": 0.02424420480178636,
+          "gripper_mae": 0.023326363087357235
+        },
+        {
+          "episode": 63,
+          "anchors": 175,
+          "loss": 0.06932339072227478,
+          "joint_mae": 0.019355240312831753,
+          "gripper_mae": 0.02020687391017143
+        },
+        {
+          "episode": 73,
+          "anchors": 174,
+          "loss": 0.03722839429974556,
+          "joint_mae": 0.021338327125840845,
+          "gripper_mae": 0.029931214580977045
+        },
+        {
+          "episode": 81,
+          "anchors": 186,
+          "loss": 0.05617713928222656,
+          "joint_mae": 0.02601805915715287,
+          "gripper_mae": 0.05165203697072785
+        },
+        {
+          "episode": 85,
+          "anchors": 162,
+          "loss": 0.03492913395166397,
+          "joint_mae": 0.025161994964816976,
+          "gripper_mae": 0.015982880738435918
+        },
+        {
+          "episode": 98,
+          "anchors": 186,
+          "loss": 0.049776945263147354,
+          "joint_mae": 0.021284821740050648,
+          "gripper_mae": 0.05527215493249055
+        },
+        {
+          "episode": 113,
+          "anchors": 153,
+          "loss": 0.030568022280931473,
+          "joint_mae": 0.018403629698966868,
+          "gripper_mae": 0.023745935923502978
+        },
+        {
+          "episode": 115,
+          "anchors": 145,
+          "loss": 0.02599296160042286,
+          "joint_mae": 0.018028169371627784,
+          "gripper_mae": 0.023487106853553586
+        },
+        {
+          "episode": 118,
+          "anchors": 184,
+          "loss": 0.040078021585941315,
+          "joint_mae": 0.02683173755518822,
+          "gripper_mae": 0.025234473103930368
+        }
+      ],
+      "elapsed_seconds": 239.55646524904296,
+      "report_sha256": "116be616d0ab11ca568ec1fd45719d2f641a33f2e97017dbc24ffe4460dcda94"
+    }
+  },
+  "baseline": {
+    "joints": {
+      "mae": 0.049724020063877106,
+      "rmse": 0.11628679931163788,
+      "p95_absolute": 0.2744119495153429,
+      "per_dimension_mae": [
+        0.0005386985721997917,
+        0.00026700677699409425,
+        0.00030856713419780135,
+        0.00043083567288704216,
+        0.00014171781367622316,
+        9.406645403942093e-05,
+        0.0003650045837275684,
+        0.11829818040132523,
+        0.06029033288359642,
+        0.09409704804420471,
+        0.1725781261920929,
+        0.05475221946835518,
+        0.09017028659582138,
+        0.10379296541213989
+      ]
+    },
+    "grippers": {
+      "mae": 0.12758995592594147,
+      "rmse": 0.31989118456840515,
+      "p95_absolute": 0.8799999952316284,
+      "per_dimension_mae": [
+        0.0,
+        0.25517454743385315
+      ]
+    },
+    "first_target_joints_mae": 0.003618558868765831,
+    "first_target_grippers_mae": 0.0,
+    "by_offset": {
+      "0": {
+        "count": 2154,
+        "joint_mae": 0.003618558868765831,
+        "gripper_mae": 0.0
+      },
+      "4": {
+        "count": 2106,
+        "joint_mae": 0.012416647747159004,
+        "gripper_mae": 0.020018992945551872
+      },
+      "14": {
+        "count": 1986,
+        "joint_mae": 0.03317937254905701,
+        "gripper_mae": 0.07430010288953781
+      },
+      "29": {
+        "count": 1806,
+        "joint_mae": 0.06216132640838623,
+        "gripper_mae": 0.16510242223739624
+      },
+      "49": {
+        "count": 1566,
+        "joint_mae": 0.09493803977966309,
+        "gripper_mae": 0.2657056450843811
+      }
+    }
+  },
+  "robot_commands": 0,
+  "GPU_memory_after_evaluation_MiB": 0,
+  "limitations": [
+    "teacher-forced recorded observations; no closed-loop robot test",
+    "one deterministic sample per anchor; stochastic sampling variance not evaluated",
+    "loss includes endpoint-padded targets and all 32 dimensions; action errors exclude padded future targets",
+    "joint physical units absent from metadata; reported as raw units",
+    "12 held-out episodes used for checkpoint selection, not a separate final test set"
+  ],
+  "paired_comparison": {
+    "joints": {
+      "episodes_2999_lower": 10,
+      "macro_delta_2999_minus_1500": -0.001097299696718186,
+      "exploratory_episode_bootstrap_ci95": [
+        -0.0015790093654004115,
+        -0.0006248151435421209
+      ]
+    },
+    "grippers": {
+      "episodes_2999_lower": 8,
+      "macro_delta_2999_minus_1500": -0.0014454077857231457,
+      "exploratory_episode_bootstrap_ci95": [
+        -0.00321553853738151,
+        0.00018479734600263385
+      ]
+    }
+  }
+}

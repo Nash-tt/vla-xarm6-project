@@ -1,0 +1,102 @@
+{
+  "scope": "live observations, official inference, no motion commands",
+  "results": [
+    {
+      "tcp_read_ms": 0.05579995922744274,
+      "rgb_read_ms": 0.5234999116510153,
+      "ultrasound_read_ms": 20.628599915653467,
+      "assembly_ms": 2.505799988284707,
+      "observation_ms": 23.716900032013655,
+      "rgb_age_ms": 30.999999959021807,
+      "ultrasound_age_ms": 3.6685,
+      "tcp_age_ms": 47.0000000204891,
+      "packet_index": 173990,
+      "request_ms": 9705.841300077736,
+      "total_ms": 9730.085699819028,
+      "request": 0,
+      "infer_ms": 231.0888529755175,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 9474.752447102219
+    }
+  ],
+  "warmup_ms": 24061.92520004697,
+  "summary": {
+    "tcp_read_ms": {
+      "mean": 0.05579995922744274,
+      "p95": 0.05579995922744274,
+      "max": 0.05579995922744274
+    },
+    "rgb_read_ms": {
+      "mean": 0.5234999116510153,
+      "p95": 0.5234999116510153,
+      "max": 0.5234999116510153
+    },
+    "ultrasound_read_ms": {
+      "mean": 20.628599915653467,
+      "p95": 20.628599915653467,
+      "max": 20.628599915653467
+    },
+    "assembly_ms": {
+      "mean": 2.505799988284707,
+      "p95": 2.505799988284707,
+      "max": 2.505799988284707
+    },
+    "observation_ms": {
+      "mean": 23.716900032013655,
+      "p95": 23.716900032013655,
+      "max": 23.716900032013655
+    },
+    "rgb_age_ms": {
+      "mean": 30.999999959021807,
+      "p95": 30.999999959021807,
+      "max": 30.999999959021807
+    },
+    "ultrasound_age_ms": {
+      "mean": 3.6685,
+      "p95": 3.6685,
+      "max": 3.6685
+    },
+    "tcp_age_ms": {
+      "mean": 47.0000000204891,
+      "p95": 47.0000000204891,
+      "max": 47.0000000204891
+    },
+    "request_ms": {
+      "mean": 9705.841300077736,
+      "p95": 9705.841300077736,
+      "max": 9705.841300077736
+    },
+    "total_ms": {
+      "mean": 9730.085699819028,
+      "p95": 9730.085699819028,
+      "max": 9730.085699819028
+    },
+    "infer_ms": {
+      "mean": 231.0888529755175,
+      "p95": 231.0888529755175,
+      "max": 231.0888529755175
+    },
+    "request_other_ms": {
+      "mean": 9474.752447102219,
+      "p95": 9474.752447102219,
+      "max": 9474.752447102219
+    }
+  },
+  "experiment_id": "D-35",
+  "date": "2026-10-31",
+  "model_experiment": "E-07",
+  "checkpoint": 9999,
+  "motion_commands": 0,
+  "server_stopped": true,
+  "first_target_distance_mm": 0.2270663271053828,
+  "max_adjacent_translation_mm": 0.828623269042845,
+  "initial_attempt": {
+    "warmup_ms": 58778.33199989982,
+    "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)",
+    "formal_request_results": 0
+  },
+  "observation_changed_since_D34": true
+}

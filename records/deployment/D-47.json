@@ -1,0 +1,29 @@
+{
+  "experiment_id": "D-47",
+  "date": "2026-11-05",
+  "candidate_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "operator_confirmed_J2": true,
+  "J5_retest": "用户确认当前方向全部正确",
+  "mapping_verified": false,
+  "local_tests_passed": 32,
+  "remote_tests_passed": 32,
+  "speed_deg_s": 90,
+  "acc_deg_s2": 500,
+  "automatic_motion": false,
+  "launch_motion_enabled": false,
+  "launch_signs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ]
+}

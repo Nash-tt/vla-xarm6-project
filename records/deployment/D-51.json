@@ -1,0 +1,18 @@
+{
+  "experiment_id": "D-51",
+  "date": "2026-11-08",
+  "stop_reason": "leader serial read failed",
+  "last_servo_return_code": 0,
+  "last_speed_deg_s": 90,
+  "last_acc_deg_s2": 500,
+  "robot_connected": true,
+  "robot_state": 4,
+  "robot_mode": 0,
+  "controller_error": 0,
+  "controller_warning": 0,
+  "communication_result_code": "未记录",
+  "root_cause": "待核实",
+  "code_changed": false,
+  "parameters_changed": false,
+  "motion_restarted": false
+}

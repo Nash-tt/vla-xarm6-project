@@ -1,0 +1,102 @@
+{
+  "experiment_id": "E-17",
+  "run_name": "pi0_gello_E17_bs8_10k",
+  "started_at": "2026-11-21T07:45:17.158859+00:00",
+  "configuration": {
+    "name": "pi0_gello_rgb_joint_lora",
+    "batch_size": 8,
+    "num_train_steps": 10000,
+    "seed": 42,
+    "num_workers": 0,
+    "model": {
+      "action_dim": 32,
+      "action_horizon": 50,
+      "max_token_len": 48,
+      "dtype": "bfloat16",
+      "paligemma_variant": "gemma_2b_lora",
+      "action_expert_variant": "gemma_300m_lora",
+      "pi05": false,
+      "discrete_state_input": false,
+      "pytorch_compile_mode": "max-autotune"
+    },
+    "optimizer": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "warmup_steps": 500,
+      "peak_lr": 2.5e-05,
+      "decay_steps": 10000,
+      "decay_lr": 2.5e-06
+    },
+    "ema_decay": null,
+    "save_interval": 1000,
+    "keep_period": null,
+    "log_interval": 100
+  },
+  "result_at_local_snapshot": {
+    "status": "completed",
+    "completed_steps": 10000,
+    "finished_at": "2026-11-21T12:38:41.487927+00:00",
+    "latest_verified_checkpoint": 9999,
+    "elapsed_seconds_including_initialization_and_checkpoint": 17609.38312434312,
+    "checkpoint_saved": true,
+    "configured_steps": 10000
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "lerobot": "0.1.0",
+    "torch": "2.7.1",
+    "numpy": "1.26.4"
+  },
+  "source_sha256": {
+    "gello_pi0_training.py": "6b19f2c28dbdc0ea3ce16662ac822eb24155f2eea612205ea96bc37a43e61530"
+  },
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "bc15ae3f26bb3afb09f74e5d081db0a7b9a69c0d9ab24f252e6ea71a985e0a99"
+    },
+    {
+      "name": "result.json",
+      "sha256": "b530f5e189d40e4ac4ff9b914422dd8cabede9dbb6a98dbff8db89e1e987aefe"
+    },
+    {
+      "name": "train.log",
+      "sha256": "bd707cd312583d01b9008e83e8b08e609bc22aa6b2464cc4eadefa4c973e6e09"
+    }
+  ],
+  "parameters_from_logged_shapes": {
+    "groups": {
+      "siglip_frozen": 414803696,
+      "language_frozen": 2508531712,
+      "action_frozen": 311464960,
+      "language_lora": 27869184,
+      "action_lora": 22118400,
+      "action_in_proj": 33792,
+      "action_out_proj": 32800,
+      "action_time_mlp_in": 2098176,
+      "action_time_mlp_out": 1049600,
+      "state_proj": 33792
+    },
+    "total": 3288036112,
+    "trainable_by_verified_llm_freeze_rule": 53235744
+  },
+  "checkpoint_save_seconds_from_log": [
+    161.29,
+    59.43,
+    46.96,
+    63.45,
+    60.85,
+    51.81,
+    61.84,
+    48.02,
+    55.17,
+    51.55
+  ]
+}

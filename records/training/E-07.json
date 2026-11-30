@@ -1,0 +1,52 @@
+{
+  "experiment_id": "E-07",
+  "recorded_date": "2026-10-15",
+  "framework": "OpenPI/JAX",
+  "config_name": "pi0_ultrasound_lora",
+  "run_name": "us_lora_bs32_s10000",
+  "batch_size": 32,
+  "configured_steps": 10000,
+  "completed_updates": 10000,
+  "checkpoint_step_zero_based": 9999,
+  "checkpoint_finalized": true,
+  "status": "TRAIN_DONE_rc_0",
+  "start_time": "2026-10-14T22:58:38+08:00",
+  "end_time": "2026-10-15T09:38:29+08:00",
+  "total_elapsed": "10:39:51",
+  "logged_training_loop_elapsed": "10:37:36",
+  "num_workers": 8,
+  "chunk_size": 50,
+  "dataset_repo_id": "vla_batch_20261007_pi0_6d_rollunwrap_scan_v21",
+  "action_transform": "DeltaActions all 6 dimensions; output AbsoluteActions",
+  "model_image_size": [
+    224,
+    224
+  ],
+  "model_state_action_padded_dim": 32,
+  "last_logged_metrics": {
+    "step": 9900,
+    "loss": 0.0419,
+    "grad_norm": 0.1966
+  },
+  "checkpoint_size_reported": "8.9G",
+  "evaluation": "not_found_in_inspected_logs",
+  "hardware_peak_memory": "formal full-run peak not recorded in available log; historical bs32 benchmark reported 21.44 GiB JAX peak, not reverified",
+  "lora_configuration": "verified in E-07-parameters.json: main r16/alpha16, expert r32/alpha32; vision and projections fully trainable",
+  "evidence": "local hash-verified full log plus prior remote checkpoint directory listing",
+  "snapshot_tool_compatibility": "OpenPI Orbax format lacks LeRobot train_config.json; existing snapshot_training_record.py not applicable",
+  "limitations": [
+    "formal run GPU peak not available in copied log",
+    "benchmark source could not be rechecked: remote host key changed; verification was not bypassed",
+    "independent evaluation not performed; native inference and real execution reported separately in D-25/D-26",
+    "not a LeRobot safetensors checkpoint"
+  ],
+  "log_source": "train_bs32_10k_20261014_2258.log",
+  "log_sha256": "a50bab50c74fa28d38004699b9db9f2bbeee0de18d300c895a6a293546ed198f",
+  "local_log_verified": true,
+  "logged_metric_count": 100,
+  "historical_hardware_record": "single RTX 4090 labeled 49140 MiB, historical record only",
+  "jax_memory_fraction_configured": 0.95,
+  "nominal_samples_seen": 320000,
+  "nominal_dataset_passes": 11.716461628588167,
+  "average_loop_seconds_per_update": 3.8256
+}

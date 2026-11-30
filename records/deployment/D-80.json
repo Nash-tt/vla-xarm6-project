@@ -1,0 +1,69 @@
+{
+  "experiment_id": "D-80",
+  "date": "2026-11-22",
+  "model": "E-17 pi0 checkpoint 9999",
+  "runs": {
+    "D80_shadow_joint1": {
+      "max_joint_step_deg": 1.0,
+      "max_tcp_step_mm": 3,
+      "speed_deg_s": 5,
+      "actions_checked": 225,
+      "accepted_checks": 5,
+      "executed_commands": 0,
+      "first_action_accepted": false,
+      "first_rejection": "TCP command step 3.350mm exceeds 3mm",
+      "roundtrip_s": [
+        0.23400000005494803,
+        0.20400000002700835,
+        0.5779999999795109,
+        0.25,
+        0.20400000002700835
+      ],
+      "raw_event_sha256": "f2ad80b85c1b51de9c49785f9294e3ae65c9a58b457f99e0f7f873586c66dada"
+    },
+    "D80_shadow_tcp4": {
+      "max_joint_step_deg": 1.0,
+      "max_tcp_step_mm": 4.0,
+      "speed_deg_s": 5,
+      "actions_checked": 225,
+      "accepted_checks": 7,
+      "executed_commands": 0,
+      "first_action_accepted": true,
+      "first_rejection": "TCP command step 4.860mm exceeds 4mm",
+      "roundtrip_s": [
+        0.2970000000204891,
+        0.2029999999795109,
+        0.5929999999934807,
+        0.20400000002700835,
+        0.18700000003445894
+      ],
+      "raw_event_sha256": "32fad67b9ea425a4e8de62397ac998b7190d3cb77c7a056f36e534fbb36236d2"
+    },
+    "D80_execute_tcp4": {
+      "max_joint_step_deg": 1.0,
+      "max_tcp_step_mm": 4.0,
+      "speed_deg_s": 5,
+      "actions_checked": 1,
+      "accepted_checks": 0,
+      "executed_commands": 0,
+      "first_action_accepted": false,
+      "first_rejection": "TCP command step 4.454mm exceeds 4mm",
+      "roundtrip_s": [
+        0.23499999998603016
+      ],
+      "raw_event_sha256": "e2c5dc298ea3225cf4e8afbe19b78b66f527a0f9e6e978c9b2104d3225588be0"
+    }
+  },
+  "status": "execution_rejected_before_enable",
+  "full_scan_completed": false,
+  "code_sha256": {
+    "gello_joint_policy.py": "58a8a48bffc0af74e61a77fa776cf1dd4b2be09946826e010ca50cb319e16a54",
+    "test_gello_joint_policy.py": "3d11752f4c0457f30258d29253fc1f0d72ccf630e47395f121f082a82c930cb5"
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0
+  },
+  "test_count_passed": 7
+}

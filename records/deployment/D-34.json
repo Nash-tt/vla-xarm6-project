@@ -1,0 +1,98 @@
+{
+  "scope": "live observations, official inference, no motion commands",
+  "results": [
+    {
+      "tcp_read_ms": 0.05189981311559677,
+      "rgb_read_ms": 0.4887999966740608,
+      "ultrasound_read_ms": 15.508400043472648,
+      "assembly_ms": 1.5313001349568367,
+      "observation_ms": 17.583400011062622,
+      "rgb_age_ms": 31.00000019185245,
+      "ultrasound_age_ms": 1.9951999999999999,
+      "tcp_age_ms": 15.00000013038516,
+      "packet_index": 160367,
+      "request_ms": 511.8060000240803,
+      "total_ms": 529.8327000346035,
+      "request": 0,
+      "infer_ms": 214.03692988678813,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 297.76907013729215
+    }
+  ],
+  "warmup_ms": 595.8358000498265,
+  "summary": {
+    "tcp_read_ms": {
+      "mean": 0.05189981311559677,
+      "p95": 0.05189981311559677,
+      "max": 0.05189981311559677
+    },
+    "rgb_read_ms": {
+      "mean": 0.4887999966740608,
+      "p95": 0.4887999966740608,
+      "max": 0.4887999966740608
+    },
+    "ultrasound_read_ms": {
+      "mean": 15.508400043472648,
+      "p95": 15.508400043472648,
+      "max": 15.508400043472648
+    },
+    "assembly_ms": {
+      "mean": 1.5313001349568367,
+      "p95": 1.5313001349568367,
+      "max": 1.5313001349568367
+    },
+    "observation_ms": {
+      "mean": 17.583400011062622,
+      "p95": 17.583400011062622,
+      "max": 17.583400011062622
+    },
+    "rgb_age_ms": {
+      "mean": 31.00000019185245,
+      "p95": 31.00000019185245,
+      "max": 31.00000019185245
+    },
+    "ultrasound_age_ms": {
+      "mean": 1.9951999999999999,
+      "p95": 1.9951999999999999,
+      "max": 1.9951999999999999
+    },
+    "tcp_age_ms": {
+      "mean": 15.00000013038516,
+      "p95": 15.00000013038516,
+      "max": 15.00000013038516
+    },
+    "request_ms": {
+      "mean": 511.8060000240803,
+      "p95": 511.8060000240803,
+      "max": 511.8060000240803
+    },
+    "total_ms": {
+      "mean": 529.8327000346035,
+      "p95": 529.8327000346035,
+      "max": 529.8327000346035
+    },
+    "infer_ms": {
+      "mean": 214.03692988678813,
+      "p95": 214.03692988678813,
+      "max": 214.03692988678813
+    },
+    "request_other_ms": {
+      "mean": 297.76907013729215,
+      "p95": 297.76907013729215,
+      "max": 297.76907013729215
+    }
+  },
+  "experiment_id": "D-34",
+  "date": "2026-10-31",
+  "model_experiment": "E-07",
+  "checkpoint": 9999,
+  "motion_commands": 0,
+  "server_stopped": true,
+  "first_target_distance_mm": 0.36521738473311327,
+  "max_adjacent_translation_mm": 0.8445163742588275,
+  "initial_attempt": "WebSocket keepalive ping timeout during initial request; retry after reconnect succeeded",
+  "initial_compile_time_seconds": null
+}

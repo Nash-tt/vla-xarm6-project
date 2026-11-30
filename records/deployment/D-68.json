@@ -1,0 +1,101 @@
+{
+  "experiment": "D-68",
+  "date": "2026-11-13",
+  "summary": {
+    "completed": 30,
+    "excluded": 2,
+    "errors": 0,
+    "label_errors": {
+      "missing_source": 0,
+      "state_mismatch": 0,
+      "action_mismatch": 0,
+      "noncausal_observation": 0,
+      "invalid_future_order": 0,
+      "segment_crossing": 0,
+      "nonfinite_or_wrong_dimension": 0
+    },
+    "motion_flagged_intervals": 30,
+    "euler_branch_crossings": 149,
+    "image_sample_count": 2690,
+    "blur_or_low_texture_candidates": 0,
+    "dark_or_bright_candidates": 0,
+    "instruction_variants": [
+      "使用超声探头扫描工件"
+    ],
+    "review": "Thresholds screen for manual review, do not automatically reject. No human outcomes changed; no robot connection.",
+    "nearest_trajectory_pairs": [
+      {
+        "a": "episode_20261112_210002_8605162e",
+        "b": "episode_20261112_210327_dd9d13fe",
+        "relative_shape_rms_mm": 26.209218201794215,
+        "start_distance_mm": 26.89489803183856
+      },
+      {
+        "a": "episode_20261112_211828_cd2638f0",
+        "b": "episode_20261112_211911_1df408e5",
+        "relative_shape_rms_mm": 27.047469849804603,
+        "start_distance_mm": 19.669857247218168
+      },
+      {
+        "a": "episode_20261112_194616_3aff3a1f",
+        "b": "episode_20261112_194731_89f0a045",
+        "relative_shape_rms_mm": 28.96431810246299,
+        "start_distance_mm": 10.558588716936411
+      },
+      {
+        "a": "episode_20261112_201636_20cfb2f6",
+        "b": "episode_20261112_202839_6e43b8a2",
+        "relative_shape_rms_mm": 31.403574637346406,
+        "start_distance_mm": 30.131583451675166
+      },
+      {
+        "a": "episode_20261112_205855_e81f64fe",
+        "b": "episode_20261112_211828_cd2638f0",
+        "relative_shape_rms_mm": 31.785077733493218,
+        "start_distance_mm": 21.677099920798938
+      },
+      {
+        "a": "episode_20261112_200123_34bd20b3",
+        "b": "episode_20261112_201636_20cfb2f6",
+        "relative_shape_rms_mm": 33.3147084994506,
+        "start_distance_mm": 25.901561616484386
+      },
+      {
+        "a": "episode_20261112_201749_579be59c",
+        "b": "episode_20261112_202221_698da332",
+        "relative_shape_rms_mm": 33.93610473732257,
+        "start_distance_mm": 13.269519825164634
+      },
+      {
+        "a": "episode_20261112_211211_4a254a2a",
+        "b": "episode_20261112_211911_1df408e5",
+        "relative_shape_rms_mm": 34.416529990429055,
+        "start_distance_mm": 27.321821288294167
+      },
+      {
+        "a": "episode_20261112_210002_8605162e",
+        "b": "episode_20261112_211828_cd2638f0",
+        "relative_shape_rms_mm": 35.0316431751534,
+        "start_distance_mm": 35.508035201115305
+      },
+      {
+        "a": "episode_20261112_205855_e81f64fe",
+        "b": "episode_20261112_210002_8605162e",
+        "relative_shape_rms_mm": 35.04939725283085,
+        "start_distance_mm": 17.553708329096605
+      }
+    ],
+    "trajectory_comparison_note": "50 normalized progress points from active states, translation removed. Exploratory similarity, not duplicate detection or image-content comparison."
+  },
+  "motion_review": {
+    "flagged_episodes": 9,
+    "max_tcp_speed_mm_s": 358.01388334695366,
+    "max_joint_speed_deg_s": 55.69687079660487
+  },
+  "limitations": [
+    "image quality sampled at about 1Hz",
+    "replay approximately 5Hz, references original images",
+    "motion thresholds are exploratory, not automatic rejection or safety limits",
+    "no task-success review, no training conversion"
+  ]
+}

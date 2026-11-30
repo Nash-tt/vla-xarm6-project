@@ -1,0 +1,98 @@
+{
+  "experiment_id": "E-15",
+  "run_name": "pi0_gello_E15_bs8_test",
+  "started_at": "2026-11-21T07:28:18.102311+00:00",
+  "configuration": {
+    "name": "pi0_gello_rgb_joint_lora",
+    "batch_size": 8,
+    "num_train_steps": 6,
+    "seed": 42,
+    "num_workers": 0,
+    "model": {
+      "action_dim": 32,
+      "action_horizon": 50,
+      "max_token_len": 48,
+      "dtype": "bfloat16",
+      "paligemma_variant": "gemma_2b_lora",
+      "action_expert_variant": "gemma_300m_lora",
+      "pi05": false,
+      "discrete_state_input": false,
+      "pytorch_compile_mode": "max-autotune"
+    },
+    "optimizer": {
+      "b1": 0.9,
+      "b2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 1e-10,
+      "clip_gradient_norm": 1.0
+    },
+    "lr_schedule": {
+      "warmup_steps": 100,
+      "peak_lr": 2.5e-05,
+      "decay_steps": 101,
+      "decay_lr": 2.5e-06
+    },
+    "ema_decay": null,
+    "save_interval": 1000,
+    "keep_period": null,
+    "log_interval": 1
+  },
+  "result_at_local_snapshot": {
+    "status": "smoke_passed",
+    "completed_steps": 6,
+    "finished_at": "2026-11-21T07:30:42.708611+00:00",
+    "elapsed_seconds_including_initialization_and_checkpoint": 152.64612466469407
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "lerobot": "0.1.0",
+    "torch": "2.7.1",
+    "numpy": "1.26.4"
+  },
+  "source_sha256": {
+    "gello_pi0_training.py": "9c3387a219083548317173010edcb388cf2bc7dccf923264febf5957d6092c87"
+  },
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "4cf4794443d50d6539c40ff00ae93266930b7d6813013f1c4712fc3f633ef6ce"
+    },
+    {
+      "name": "result.json",
+      "sha256": "ec126ddbb93bac7bea62b2e52e115209cbd9110de90806e83416c2c0c3388395"
+    },
+    {
+      "name": "train.log",
+      "sha256": "62b29adcd02bfd7aaaeb455dad85346716bad525ff3d0967fd40b82a32f3f5ff"
+    }
+  ],
+  "checkpoint_save_seconds_from_log": [],
+  "actual_parameter_counts": {
+    "total": 3288036112,
+    "trainable": 53235744
+  },
+  "device_memory_stats": {
+    "num_allocs": 10123,
+    "bytes_in_use": 7127946240,
+    "peak_bytes_in_use": 9697437440,
+    "largest_alloc_size": 2569487360,
+    "bytes_limit": 22758004542,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 0,
+    "pool_bytes": 22758004480,
+    "peak_pool_bytes": 22758004480
+  },
+  "stable_window": {
+    "steps": "2-6",
+    "count": 5,
+    "mean_seconds": 1.6070137896575034,
+    "samples_per_second": 4.9781775685353695
+  },
+  "status_scope": {
+    "checkpoint_saved": false,
+    "independent_evaluation": false
+  }
+}

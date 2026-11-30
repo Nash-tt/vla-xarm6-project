@@ -1,0 +1,18 @@
+{
+  "experiment_id": "D-58",
+  "date": "2026-11-12",
+  "teleoperation_without_recording": true,
+  "teleoperation_during_finalize": true,
+  "active_recording_sensor_checks_preserved": true,
+  "typing_space_in_instruction_enables_motion": false,
+  "local_tests_passed": 56,
+  "remote_tests_passed": 56,
+  "physical_motion_result": "待现场验证",
+  "control_parameters_changed": false,
+  "source_sha256": {
+    "robot/real_robot/gello_collect_panel.py": "811f392136dc9b6ae187c11c2b5a0f3686f25d3e91309cf16a24c9a752a40ed2",
+    "robot/real_robot/test_gello_episode_recorder.py": "1abaca319287c97e50b1e37e0ca7398566596d4163117259d7c582d7cbb267c7"
+  },
+  "launch_running": true,
+  "launch_motion_enabled": false
+}

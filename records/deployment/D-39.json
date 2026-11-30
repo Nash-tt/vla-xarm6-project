@@ -1,0 +1,57 @@
+{
+  "experiment_id": "D-39",
+  "date": "2026-11-03",
+  "scope": "configurable GELLO cumulative ranges and recoverable application-range pauses",
+  "user_requested_changes": true,
+  "configured_ranges": {
+    "joint_workspace_deg": 15,
+    "orientation_workspace_deg": 15,
+    "tcp_workspace_mm": 0,
+    "duration_s": 0
+  },
+  "compatibility_defaults": {
+    "joint_workspace_deg": 5,
+    "orientation_workspace_deg": 3
+  },
+  "operator_action_required_for_recovery": true,
+  "recovery_button_enables_motion": false,
+  "old_targets_discarded_on_recovery": true,
+  "workspace_anchor_fixed_for_session": true,
+  "local_tests_passed": 18,
+  "remote_tests_passed": 18,
+  "read_only_recovery_probe": {
+    "real_device_reads": true,
+    "range_pause_state_simulated": true,
+    "sdk_writes_forbidden": true,
+    "recovered": true,
+    "enabled_after": false,
+    "old_target_discarded": true,
+    "workspace_anchor_unchanged": true,
+    "state_before": 5,
+    "state_after": 5,
+    "mode_before": 0,
+    "mode_after": 0,
+    "errors_before_after": 0,
+    "warnings_before_after": 0,
+    "motion_commands": 0
+  },
+  "latest_window_launch": {
+    "running": true,
+    "motion_enabled": false,
+    "task_execution_time_limit": "PT0S",
+    "planned_actual_motion_result": "pending operator trial"
+  },
+  "hard_faults_still_latched": [
+    "serial/robot disconnect",
+    "force/torque invalid or excessive",
+    "robot error/warning",
+    "controller joint limit",
+    "tracking error",
+    "single step jump",
+    "watchdog"
+  ],
+  "source_sha256": {
+    "robot/real_robot/gello_xarm6_teleop.py": "a4926c2b62b076de74575401f67236389d43b4571a6e5b419a4f7dc04c46568b",
+    "robot/real_robot/test_gello_xarm6_teleop.py": "056709014521a60113731e423606887b31a67d5aab41be22e2c2974e63708ed0"
+  }
+}

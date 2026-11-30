@@ -1,0 +1,98 @@
+{
+  "scope": "live observations, official inference, no motion commands",
+  "results": [
+    {
+      "tcp_read_ms": 0.12459978461265564,
+      "rgb_read_ms": 1.012299908325076,
+      "ultrasound_read_ms": 24.558600038290024,
+      "assembly_ms": 2.1208999678492546,
+      "observation_ms": 27.820799965411425,
+      "rgb_age_ms": 0.0,
+      "ultrasound_age_ms": 84.673,
+      "tcp_age_ms": 16.00000006146729,
+      "packet_index": 33374,
+      "request_ms": 447.6893001701683,
+      "total_ms": 475.92530003748834,
+      "request": 0,
+      "infer_ms": 185.2957010269165,
+      "shape": [
+        50,
+        6
+      ],
+      "request_other_ms": 262.3935991432518
+    }
+  ],
+  "warmup_ms": 23795.811400050297,
+  "summary": {
+    "tcp_read_ms": {
+      "mean": 0.12459978461265564,
+      "p95": 0.12459978461265564,
+      "max": 0.12459978461265564
+    },
+    "rgb_read_ms": {
+      "mean": 1.012299908325076,
+      "p95": 1.012299908325076,
+      "max": 1.012299908325076
+    },
+    "ultrasound_read_ms": {
+      "mean": 24.558600038290024,
+      "p95": 24.558600038290024,
+      "max": 24.558600038290024
+    },
+    "assembly_ms": {
+      "mean": 2.1208999678492546,
+      "p95": 2.1208999678492546,
+      "max": 2.1208999678492546
+    },
+    "observation_ms": {
+      "mean": 27.820799965411425,
+      "p95": 27.820799965411425,
+      "max": 27.820799965411425
+    },
+    "rgb_age_ms": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "ultrasound_age_ms": {
+      "mean": 84.673,
+      "p95": 84.673,
+      "max": 84.673
+    },
+    "tcp_age_ms": {
+      "mean": 16.00000006146729,
+      "p95": 16.00000006146729,
+      "max": 16.00000006146729
+    },
+    "request_ms": {
+      "mean": 447.6893001701683,
+      "p95": 447.6893001701683,
+      "max": 447.6893001701683
+    },
+    "total_ms": {
+      "mean": 475.92530003748834,
+      "p95": 475.92530003748834,
+      "max": 475.92530003748834
+    },
+    "infer_ms": {
+      "mean": 185.2957010269165,
+      "p95": 185.2957010269165,
+      "max": 185.2957010269165
+    },
+    "request_other_ms": {
+      "mean": 262.3935991432518,
+      "p95": 262.3935991432518,
+      "max": 262.3935991432518
+    }
+  },
+  "experiment_id": "D-30",
+  "date": "2026-10-31",
+  "weights": "official pi0_base, unchanged",
+  "normalization": "E-07 task norm stats",
+  "io_adapter": "existing ultrasound inputs and delta/absolute output transforms",
+  "motion_commands": 0,
+  "server_stopped": true,
+  "first_target_distance_mm": 16.04127793881476,
+  "max_target_distance_mm": 24.655047056033627,
+  "max_adjacent_translation_mm": 1.1531055469921279
+}

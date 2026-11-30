@@ -1,0 +1,59 @@
+{
+  "experiment_id": "E-21",
+  "run_name": "tron2_full_E21_20261125",
+  "started_at": "2026-11-25; exact process start not measured",
+  "configuration": {
+    "name": "tron2_pi05_full",
+    "batch_size": 32,
+    "num_train_steps": 3000,
+    "seed": 42,
+    "num_workers": 16,
+    "model": "Pi0Config(action_dim=32, action_horizon=50, max_token_len=200, dtype='bfloat16', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=True, pytorch_compile_mode='max-autotune')",
+    "optimizer": "AdamW(b1=0.9, b2=0.95, eps=1e-08, weight_decay=1e-10, clip_gradient_norm=1.0)",
+    "lr_schedule": "CosineDecaySchedule(warmup_steps=200, peak_lr=1e-05, decay_steps=2999, decay_lr=1e-06)",
+    "ema_decay": null,
+    "save_interval": 1500,
+    "keep_period": 1500,
+    "log_interval": 10
+  },
+  "result_at_local_snapshot": {
+    "status": "complete",
+    "completed_steps": 3000,
+    "finished_at": "2026-11-25T18:46:41.992278+00:00",
+    "resumable_checkpoint": true,
+    "latest_verified_checkpoint": 2999,
+    "sampled_peak_memory_MiB": 61347,
+    "checkpoint_saved": true,
+    "configured_steps": 3000,
+    "last_logged_completed_steps_lower_bound": 2991
+  },
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "optax": "0.2.4",
+    "torch": "2.7.1",
+    "lerobot": "0.1.0"
+  },
+  "source_sha256": "e8003f3692735036fe274851793f7135ab6fb97472ca83fe25cc5ed9b83ca27f",
+  "evidence": [
+    {
+      "name": "resolved_config.json",
+      "sha256": "d94b6c7b7b14ad90042d6bb338d09b3c652ee7b0d85b306210e8c43b3c0250cd"
+    },
+    {
+      "name": "result.json",
+      "sha256": "9c9d99d227aea86d05435698c7205e5af7b6ede756fa0bd5e10c1f104984268f"
+    },
+    {
+      "name": "train.log",
+      "sha256": "59a7960debcbe019ad38b89913c8ac0d5d90568a9725545445eb99ebd92da816"
+    },
+    {
+      "name": "gpu_samples.csv",
+      "sha256": "7dd3a47411bbcfc5ad949364465768e42b14ee6622e7085084444419372b5f96"
+    }
+  ],
+  "checkpoint_save_seconds_from_log": [],
+  "sampled_nvidia_smi_peak_MiB": 61347
+}

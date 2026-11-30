@@ -1,0 +1,30 @@
+{
+  "experiment_id": "D-42",
+  "date": "2026-11-03",
+  "trigger": "TCP target step exceeds 3mm in D-41",
+  "mode": "official-follow with project TCP step fitting",
+  "tcp_final_step_cap_mm": 3,
+  "fitting_accept_mm": 2.9,
+  "bisection_iterations": 12,
+  "local_tests_passed": 22,
+  "remote_tests_passed": 22,
+  "launch_task_running": true,
+  "launch_motion_enabled": false,
+  "actual_motion_result": "待核实",
+  "end_to_end_latency": "未测量",
+  "first_launch_fault": "leader serial read failed",
+  "serial_recheck": {
+    "samples": 120,
+    "complete": true,
+    "mean_read_ms": 22.883002500005507,
+    "root_cause": "待核实"
+  },
+  "retry_launch_motion_enabled": false,
+  "retry1_result": {
+    "tcp_step_fitting_observed_in_actual_motion": true,
+    "last_servo_return_code": 0,
+    "stop_reason": "leader jump exceeds 5 deg",
+    "offending_joint_and_raw_reading": "未记录，不能核实",
+    "motion_restart_after_latest_fault": false
+  }
+}

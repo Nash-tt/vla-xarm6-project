@@ -1,0 +1,53 @@
+{
+  "experiment_id": "D-83",
+  "training_experiment": "E-17",
+  "date": "2026-11-22",
+  "runs": {
+    "D83_shadow": {
+      "joint_step_deg": 1.8,
+      "tcp_step_mm": 6.0,
+      "tcp_workspace_mm": 50.0,
+      "speed_deg_s": 5,
+      "checked": 225,
+      "accepted_checks": 10,
+      "executed_commands": 0,
+      "roundtrip_s": [
+        0.2339999999385327,
+        0.32900000002700835,
+        0.21899999992456287,
+        0.2029999999795109,
+        0.21799999999348074
+      ],
+      "final_rejection": "joint tracking target distance 10.680 deg exceeds 5.0",
+      "stop_return_code": null,
+      "evidence_sha256": "5a4526ed852749cd6a799a2d9818c355510a4c20e912cf09723c4360fbbbef78"
+    },
+    "D83_execute": {
+      "joint_step_deg": 1.8,
+      "tcp_step_mm": 6.0,
+      "tcp_workspace_mm": 50.0,
+      "speed_deg_s": 5,
+      "checked": 6,
+      "accepted_checks": 5,
+      "executed_commands": 5,
+      "roundtrip_s": [
+        0.2339999999385327
+      ],
+      "final_rejection": "joint tracking target distance 5.055 deg exceeds 5.0",
+      "stop_return_code": 0,
+      "evidence_sha256": "e5da0775405eb72e45baa7b5bc711c8483999b9384ace1dd791ae7b59e9a87fc",
+      "first_command_log_to_stop_log_s": 0.2872099
+    }
+  },
+  "final_robot_check": {
+    "state": 5,
+    "error": 0,
+    "warning": 0,
+    "actual_tcp_distance_from_start_mm": 4.627369952872361,
+    "max_actual_joint_delta_deg": 1.4031163444958783
+  },
+  "full_scan_completed": false,
+  "physical_motion_duration": "not measured",
+  "unit_tests_passed": 10,
+  "client_sha256": "8b69fdd3df44e76e1ed304dc0daafdc0539efa989cccf5676d3a60c8c3b907de"
+}

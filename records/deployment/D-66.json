@@ -1,0 +1,59 @@
+{
+  "experiment": "D-66",
+  "date": "2026-11-13",
+  "totals": {
+    "directories": 32,
+    "audited": 30,
+    "audit_failed": 2,
+    "duration_s": 1456.7215620000002,
+    "candidate_samples": 19894,
+    "valid_samples": 12238,
+    "robot_states": 40422,
+    "ultrasound_packets": 31518,
+    "issue_episodes": 2,
+    "cameras": {
+      "fixed": {
+        "frames": 40241,
+        "dropped": 0,
+        "missing_files": 0,
+        "decode_checked": 40241,
+        "decode_invalid": 0,
+        "device_frame_number_gaps": 0
+      },
+      "wrist": {
+        "frames": 39963,
+        "dropped": 0,
+        "missing_files": 0,
+        "decode_checked": 39963,
+        "decode_invalid": 0,
+        "device_frame_number_gaps": 0
+      }
+    },
+    "invalid_reasons_overlapping": {
+      "not_motion_active": 959,
+      "rgb_fixed_over_limit": 0,
+      "rgb_wrist_over_limit": 0,
+      "robot_over_limit": 14,
+      "ultrasound_over_limit": 6968
+    },
+    "valid_contiguous_runs": {
+      "count": 2668,
+      "runs_at_least50": 6,
+      "samples_in_runs_at_least50": 2280
+    },
+    "ultrasound_settings_variants": 0,
+    "missing_ultrasound_settings_episodes": 30,
+    "episodes_without_contiguous50": 27
+  },
+  "checks": {
+    "all_rgb_decoded": true,
+    "nonfinite_state_rows": 0,
+    "ultrasound_bad_ranges": 0
+  },
+  "limitations": [
+    "all 30 completed episodes lack applied ultrasound settings",
+    "27 completed episodes have no continuous 50 valid samples at 15Hz/100ms",
+    "ultrasound signal quality not evaluated",
+    "no training conversion or review status change"
+  ]
+}

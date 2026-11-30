@@ -1,0 +1,26 @@
+{
+  "experiments": [
+    {
+      "experiment": "E-14",
+      "batch_size": 4,
+      "seconds_per_step": 0.8480057466775179,
+      "samples_per_second": 4.7169491665262635,
+      "jax_peak_bytes_in_use": 8464111616,
+      "jax_pool_bytes": 22758004480
+    },
+    {
+      "experiment": "E-15",
+      "batch_size": 8,
+      "seconds_per_step": 1.6070137896575034,
+      "samples_per_second": 4.9781775685353695,
+      "jax_peak_bytes_in_use": 9697437440,
+      "jax_pool_bytes": 22758004480
+    }
+  ],
+  "selected_batch": 8,
+  "planned_steps": 15000,
+  "sample_budget": 120000,
+  "equivalent_dataset_passes": 6.358963488951301,
+  "throughput_increase_fraction": 0.05538079652477679,
+  "limits": "5 timed post-compile steps; not final convergence evidence, peak bytes are JAX allocator accounting not entire GPU, saving excluded"
+}
